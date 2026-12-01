@@ -1,0 +1,2 @@
+[[fn [] [let local 1]]]
+[say local]

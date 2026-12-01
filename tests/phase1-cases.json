@@ -1,0 +1,642 @@
+[
+  {
+    "path": "phase1/semantics.zj",
+    "stdout": "PHASE1 PASS\n",
+    "error": null,
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-let.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-set.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-fn.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-if.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-while.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-do.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-and.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/string-or.zj",
+    "stdout": "",
+    "error": "value is not callable",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-suffix.zj",
+    "stdout": "",
+    "error": "invalid integer literal: 12abc",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-double-underscore.zj",
+    "stdout": "",
+    "error": "invalid integer literal: 1__0",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-trailing-underscore.zj",
+    "stdout": "",
+    "error": "invalid integer literal: 1_",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-float.zj",
+    "stdout": "",
+    "error": "invalid integer literal: 1.2",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-hex.zj",
+    "stdout": "",
+    "error": "invalid integer literal: 0x10",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-unicode-digit.zj",
+    "stdout": "",
+    "error": "invalid integer literal: １２",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/number-signed-bad.zj",
+    "stdout": "",
+    "error": "invalid integer literal: +1x",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/zero-arity.zj",
+    "stdout": "",
+    "error": "wrong function argument count",
+    "line": 2,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/normal-arity.zj",
+    "stdout": "",
+    "error": "wrong function argument count",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/duplicate-param.zj",
+    "stdout": "",
+    "error": "invalid parameters: duplicate name",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/invalid-param.zj",
+    "stdout": "",
+    "error": "invalid parameters",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/nested-param.zj",
+    "stdout": "",
+    "error": "invalid parameters",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/empty.zj",
+    "stdout": "",
+    "error": "empty expression; use [array]",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/empty-body.zj",
+    "stdout": "",
+    "error": "fn requires parameter list and body",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/empty-expression-body.zj",
+    "stdout": "",
+    "error": "empty expression; use [array]",
+    "line": 1,
+    "column": 8,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/fn-type.zj",
+    "stdout": "",
+    "error": "fn requires parameter list and body",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/if-arity.zj",
+    "stdout": "",
+    "error": "if requires condition and two branches",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/while-arity.zj",
+    "stdout": "",
+    "error": "while requires condition and body",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/let-type.zj",
+    "stdout": "",
+    "error": "binding requires name and value",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/set-arity.zj",
+    "stdout": "",
+    "error": "binding requires name and value",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/reserved.zj",
+    "stdout": "",
+    "error": "reserved binding: if",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/reserved-param.zj",
+    "stdout": "",
+    "error": "invalid parameters",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/body-location.zj",
+    "stdout": "",
+    "error": "+: TypeError:",
+    "line": 2,
+    "column": 3,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/undefined-location.zj",
+    "stdout": "",
+    "error": "undefined name: missing",
+    "line": 2,
+    "column": 3,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/missing-bracket.zj",
+    "stdout": "",
+    "error": "missing ]",
+    "line": 2,
+    "column": 3,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/extra-bracket.zj",
+    "stdout": "",
+    "error": "unexpected ]",
+    "line": 2,
+    "column": 2,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/bad-escape.zj",
+    "stdout": "",
+    "error": "invalid string:",
+    "line": 1,
+    "column": 7,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/unterminated-string.zj",
+    "stdout": "",
+    "error": "invalid string:",
+    "line": 1,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/index-low.zj",
+    "stdout": "",
+    "error": "get: IndexError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/index-type.zj",
+    "stdout": "",
+    "error": "get: TypeError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/key-missing.zj",
+    "stdout": "",
+    "error": "get: KeyError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/key-unhashable.zj",
+    "stdout": "",
+    "error": "record: TypeError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/pop-empty.zj",
+    "stdout": "",
+    "error": "pop: IndexError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/push-type.zj",
+    "stdout": "",
+    "error": "expected array",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/put-string.zj",
+    "stdout": "",
+    "error": "expected array or record",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/len-type.zj",
+    "stdout": "",
+    "error": "expected string, array or record",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/int-bad.zj",
+    "stdout": "",
+    "error": "int: ValueError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/json-bad.zj",
+    "stdout": "",
+    "error": "unjson: JSONDecodeError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/json-function.zj",
+    "stdout": "",
+    "error": "json: TypeError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/json-cycle.zj",
+    "stdout": "",
+    "error": "json: ValueError:",
+    "line": 3,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/read-missing.zj",
+    "stdout": "",
+    "error": "read: FileNotFoundError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/write-type.zj",
+    "stdout": "",
+    "error": "expected string content",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/ask-eof.zj",
+    "stdout": "",
+    "error": "ask: EOFError:",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/ask-type.zj",
+    "stdout": "",
+    "error": "expected string prompt",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/local-scope.zj",
+    "stdout": "",
+    "error": "undefined name: local",
+    "line": 2,
+    "column": 6,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/recursion.zj",
+    "stdout": "",
+    "error": "recursion limit exceeded",
+    "line": null,
+    "column": null,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-55.zj",
+    "stdout": "",
+    "error": "+ requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-56.zj",
+    "stdout": "",
+    "error": "- requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-57.zj",
+    "stdout": "",
+    "error": "* requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-58.zj",
+    "stdout": "",
+    "error": "/ requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-59.zj",
+    "stdout": "",
+    "error": "% requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-60.zj",
+    "stdout": "",
+    "error": "= requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-61.zj",
+    "stdout": "",
+    "error": "!= requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-62.zj",
+    "stdout": "",
+    "error": "< requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-63.zj",
+    "stdout": "",
+    "error": "> requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-64.zj",
+    "stdout": "",
+    "error": "<= requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-65.zj",
+    "stdout": "",
+    "error": ">= requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-66.zj",
+    "stdout": "",
+    "error": "not requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-67.zj",
+    "stdout": "",
+    "error": "len requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-68.zj",
+    "stdout": "",
+    "error": "get requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-69.zj",
+    "stdout": "",
+    "error": "put requires 3 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-70.zj",
+    "stdout": "",
+    "error": "push requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-71.zj",
+    "stdout": "",
+    "error": "pop requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-72.zj",
+    "stdout": "",
+    "error": "str requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-73.zj",
+    "stdout": "",
+    "error": "int requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-74.zj",
+    "stdout": "",
+    "error": "ask requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-75.zj",
+    "stdout": "",
+    "error": "assert requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-76.zj",
+    "stdout": "",
+    "error": "read requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-77.zj",
+    "stdout": "",
+    "error": "write requires 2 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-78.zj",
+    "stdout": "",
+    "error": "json requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  },
+  {
+    "path": "phase1/builtin-arity-79.zj",
+    "stdout": "",
+    "error": "unjson requires 1 arguments; got 0",
+    "line": 1,
+    "column": 1,
+    "stdin": ""
+  }
+]

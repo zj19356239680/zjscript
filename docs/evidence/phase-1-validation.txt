@@ -1,0 +1,28 @@
+Phase 1 final validation (2026-12-01, Asia/Shanghai)
+COMMAND: python --version
+Python 3.14.4
+EXIT: 0
+COMMAND: python -c "import platform,sys; print(platform.platform()); print(sys.executable)"
+Windows-11-10.0.26200-SP0
+C:\Users\zhoujian\.local\bin\python.exe
+EXIT: 0
+COMMAND: python tests/run.py
+Original regressions: 12/12 passed
+Phase 1 regressions: 80 passed
+CLI checks: 4 passed
+Document examples: 5 passed
+101 black-box cases passed
+EXIT: 0
+COMMAND: python -O tests/run.py
+Original regressions: 12/12 passed
+Phase 1 regressions: 80 passed
+CLI checks: 4 passed
+Document examples: 5 passed
+101 black-box cases passed
+EXIT: 0
+COMMAND: git diff --check
+warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/language.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/run.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'zj.py', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0

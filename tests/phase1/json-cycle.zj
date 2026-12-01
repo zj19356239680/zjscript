@@ -1,0 +1,3 @@
+[let a [array]]
+[push a a]
+[json a]
