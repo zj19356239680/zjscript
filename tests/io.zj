@@ -1,0 +1,4 @@
+[let name [ask ""]]
+[write "sample.txt" name]
+[assert [= [read "sample.txt"] name]]
+[say name]

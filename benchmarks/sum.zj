@@ -1,0 +1,6 @@
+[let i 0]
+[let total 0]
+[while [< i 100000]
+  [set total [+ total [% i 97]]]
+  [set i [+ i 1]]]
+[say total]
