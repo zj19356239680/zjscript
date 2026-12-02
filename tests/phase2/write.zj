@@ -1,0 +1,5 @@
+[assert [= [write "result.txt" "old content"] 11]]
+[assert [= [write "result.txt" "中🙂\n"] 3]]
+[assert [= [read "result.txt"] "中🙂\n"]]
+[assert [= [write "empty.txt" ""] 0]]
+[assert [= [write "sub/relative.txt" "relative"] 8]]

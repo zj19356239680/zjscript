@@ -1,0 +1,6 @@
+[assert [= [int true] 1]]
+[assert [= [int false] 0]]
+[assert [= [int -7] -7]]
+[assert [= [int " +1_000 "] 1000]]
+[assert [= [int "１２"] 12]]
+[assert [= [int [unjson "-1.9"]] -1]]

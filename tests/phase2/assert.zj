@@ -1,0 +1,4 @@
+[assert [= [assert 1] true]]
+[assert [assert "yes"]]
+[assert [assert [array 0]]]
+[assert [assert [fn [] nil]]]

@@ -1,0 +1,3 @@
+[write "kept.txt" "已写入"]
+[say "before"]
+[/ 1 0]

@@ -1,0 +1,2 @@
+[let sum [fn [a b] [+ a b]]]
+[say [sum 3 4]]

@@ -1,0 +1,8 @@
+[let a [array]]
+[let alias a]
+[assert [= [push a 1] nil]]
+[assert [= alias [array 1]]]
+[let child [array]]
+[push a child]
+[push child 2]
+[assert [= [get a -1] [array 2]]]

@@ -1,0 +1,6 @@
+[assert [= [len ""] 0]]
+[assert [= [len [array]] 0]]
+[assert [= [len [record]] 0]]
+[assert [= [len "中🙂e\u0301"] 4]]
+[assert [= [len [array nil false]] 2]]
+[assert [= [len [record "x" 1 "x" 2]] 1]]

@@ -1,0 +1,4 @@
+[let a [array "one" "two"]]
+[assert [= [pop a] "two"]]
+[assert [= [pop a] "one"]]
+[assert [= [len a] 0]]

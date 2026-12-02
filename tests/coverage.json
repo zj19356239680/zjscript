@@ -1,0 +1,3636 @@
+[
+  {
+    "feature": "+",
+    "normal": {
+      "description": "数值/布尔/浮点加法、字符串及数组连接，大整数进位",
+      "refs": [
+        {
+          "id": "s2.add",
+          "line": 1
+        },
+        {
+          "id": "s2.add",
+          "line": 2
+        },
+        {
+          "id": "s2.add",
+          "line": 3
+        },
+        {
+          "id": "s2.add",
+          "line": 4
+        },
+        {
+          "id": "s2.add",
+          "line": 5
+        },
+        {
+          "id": "s2.add",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-55",
+          "line": 1
+        },
+        {
+          "id": "s2.add-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.add",
+          "line": 1
+        },
+        {
+          "id": "s2.add",
+          "line": 2
+        },
+        {
+          "id": "s2.add",
+          "line": 3
+        },
+        {
+          "id": "s2.add",
+          "line": 4
+        },
+        {
+          "id": "s2.add",
+          "line": 5
+        },
+        {
+          "id": "s2.add",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "-",
+    "normal": {
+      "description": "整数负数、布尔、浮点减法",
+      "refs": [
+        {
+          "id": "s2.subtract",
+          "line": 1
+        },
+        {
+          "id": "s2.subtract",
+          "line": 2
+        },
+        {
+          "id": "s2.subtract",
+          "line": 3
+        },
+        {
+          "id": "s2.subtract",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-56",
+          "line": 1
+        },
+        {
+          "id": "s2.subtract-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.subtract",
+          "line": 1
+        },
+        {
+          "id": "s2.subtract",
+          "line": 2
+        },
+        {
+          "id": "s2.subtract",
+          "line": 3
+        },
+        {
+          "id": "s2.subtract",
+          "line": 4
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "*",
+    "normal": {
+      "description": "数值乘法、字符串/数组重复、零与负次数",
+      "refs": [
+        {
+          "id": "s2.multiply",
+          "line": 1
+        },
+        {
+          "id": "s2.multiply",
+          "line": 2
+        },
+        {
+          "id": "s2.multiply",
+          "line": 3
+        },
+        {
+          "id": "s2.multiply",
+          "line": 4
+        },
+        {
+          "id": "s2.multiply",
+          "line": 5
+        },
+        {
+          "id": "s2.multiply",
+          "line": 6
+        },
+        {
+          "id": "s2.multiply",
+          "line": 7
+        },
+        {
+          "id": "s2.multiply",
+          "line": 8
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-57",
+          "line": 1
+        },
+        {
+          "id": "s2.multiply-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.multiply",
+          "line": 1
+        },
+        {
+          "id": "s2.multiply",
+          "line": 2
+        },
+        {
+          "id": "s2.multiply",
+          "line": 3
+        },
+        {
+          "id": "s2.multiply",
+          "line": 4
+        },
+        {
+          "id": "s2.multiply",
+          "line": 5
+        },
+        {
+          "id": "s2.multiply",
+          "line": 6
+        },
+        {
+          "id": "s2.multiply",
+          "line": 7
+        },
+        {
+          "id": "s2.multiply",
+          "line": 8
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "/",
+    "normal": {
+      "description": "正负数向下取整、布尔除法、浮点结果类型",
+      "refs": [
+        {
+          "id": "s2.divide",
+          "line": 1
+        },
+        {
+          "id": "s2.divide",
+          "line": 2
+        },
+        {
+          "id": "s2.divide",
+          "line": 3
+        },
+        {
+          "id": "s2.divide",
+          "line": 4
+        },
+        {
+          "id": "s2.divide",
+          "line": 5
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误、除零",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-58",
+          "line": 1
+        },
+        {
+          "id": "s2.divide-type",
+          "line": 1
+        },
+        {
+          "id": "original.zero",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.divide",
+          "line": 1
+        },
+        {
+          "id": "s2.divide",
+          "line": 2
+        },
+        {
+          "id": "s2.divide",
+          "line": 3
+        },
+        {
+          "id": "s2.divide",
+          "line": 4
+        },
+        {
+          "id": "s2.divide",
+          "line": 5
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "%",
+    "normal": {
+      "description": "正负余数、布尔/浮点及字符串格式化",
+      "refs": [
+        {
+          "id": "s2.modulo",
+          "line": 1
+        },
+        {
+          "id": "s2.modulo",
+          "line": 2
+        },
+        {
+          "id": "s2.modulo",
+          "line": 3
+        },
+        {
+          "id": "s2.modulo",
+          "line": 4
+        },
+        {
+          "id": "s2.modulo",
+          "line": 5
+        },
+        {
+          "id": "s2.modulo",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误、除零",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-59",
+          "line": 1
+        },
+        {
+          "id": "s2.modulo-type",
+          "line": 1
+        },
+        {
+          "id": "s2.modulo-zero",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.modulo",
+          "line": 1
+        },
+        {
+          "id": "s2.modulo",
+          "line": 2
+        },
+        {
+          "id": "s2.modulo",
+          "line": 3
+        },
+        {
+          "id": "s2.modulo",
+          "line": 4
+        },
+        {
+          "id": "s2.modulo",
+          "line": 5
+        },
+        {
+          "id": "s2.modulo",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "=",
+    "normal": {
+      "description": "异类不相等、布尔数值相等、数组/结构值相等、函数身份",
+      "refs": [
+        {
+          "id": "s2.equal",
+          "line": 1
+        },
+        {
+          "id": "s2.equal",
+          "line": 2
+        },
+        {
+          "id": "s2.equal",
+          "line": 3
+        },
+        {
+          "id": "s2.equal",
+          "line": 4
+        },
+        {
+          "id": "s2.equal",
+          "line": 5
+        },
+        {
+          "id": "s2.equal",
+          "line": 7
+        },
+        {
+          "id": "s2.equal",
+          "line": 8
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；一般异类比较合法，不制造类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-60",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.equal",
+          "line": 1
+        },
+        {
+          "id": "s2.equal",
+          "line": 2
+        },
+        {
+          "id": "s2.equal",
+          "line": 3
+        },
+        {
+          "id": "s2.equal",
+          "line": 4
+        },
+        {
+          "id": "s2.equal",
+          "line": 5
+        },
+        {
+          "id": "s2.equal",
+          "line": 7
+        },
+        {
+          "id": "s2.equal",
+          "line": 8
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "!=",
+    "normal": {
+      "description": "不相等、布尔数值相等、空数组相等",
+      "refs": [
+        {
+          "id": "s2.not-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；一般异类比较合法，不制造类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-61",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.not-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.not-equal",
+          "line": 4
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "<",
+    "normal": {
+      "description": "数值、字符串、数组字典序、布尔",
+      "refs": [
+        {
+          "id": "s2.less",
+          "line": 1
+        },
+        {
+          "id": "s2.less",
+          "line": 2
+        },
+        {
+          "id": "s2.less",
+          "line": 3
+        },
+        {
+          "id": "s2.less",
+          "line": 4
+        },
+        {
+          "id": "s2.less",
+          "line": 5
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-62",
+          "line": 1
+        },
+        {
+          "id": "s2.less-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.less",
+          "line": 1
+        },
+        {
+          "id": "s2.less",
+          "line": 2
+        },
+        {
+          "id": "s2.less",
+          "line": 3
+        },
+        {
+          "id": "s2.less",
+          "line": 4
+        },
+        {
+          "id": "s2.less",
+          "line": 5
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": ">",
+    "normal": {
+      "description": "数值、字符串、数组字典序、浮点",
+      "refs": [
+        {
+          "id": "s2.greater",
+          "line": 1
+        },
+        {
+          "id": "s2.greater",
+          "line": 2
+        },
+        {
+          "id": "s2.greater",
+          "line": 3
+        },
+        {
+          "id": "s2.greater",
+          "line": 4
+        },
+        {
+          "id": "s2.greater",
+          "line": 5
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-63",
+          "line": 1
+        },
+        {
+          "id": "s2.greater-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.greater",
+          "line": 1
+        },
+        {
+          "id": "s2.greater",
+          "line": 2
+        },
+        {
+          "id": "s2.greater",
+          "line": 3
+        },
+        {
+          "id": "s2.greater",
+          "line": 4
+        },
+        {
+          "id": "s2.greater",
+          "line": 5
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "<=",
+    "normal": {
+      "description": "相等边界、顺序、字符串、数组、布尔",
+      "refs": [
+        {
+          "id": "s2.less-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 4
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 5
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-64",
+          "line": 1
+        },
+        {
+          "id": "s2.less-equal-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.less-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 4
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 5
+        },
+        {
+          "id": "s2.less-equal",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": ">=",
+    "normal": {
+      "description": "相等边界、顺序、字符串、数组、布尔",
+      "refs": [
+        {
+          "id": "s2.greater-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 4
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 5
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "数量错误；类型错误",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-65",
+          "line": 1
+        },
+        {
+          "id": "s2.greater-equal-type",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "同一专用程序逐条断言零值/相等/负数或空值等适用边界",
+      "refs": [
+        {
+          "id": "s2.greater-equal",
+          "line": 1
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 2
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 3
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 4
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 5
+        },
+        {
+          "id": "s2.greater-equal",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "not",
+    "normal": {
+      "description": "覆盖全部假值和代表性真值；返回布尔",
+      "refs": [
+        {
+          "id": "s2.not",
+          "line": 1
+        },
+        {
+          "id": "s2.not",
+          "line": 2
+        },
+        {
+          "id": "s2.not",
+          "line": 3
+        },
+        {
+          "id": "s2.not",
+          "line": 4
+        },
+        {
+          "id": "s2.not",
+          "line": 5
+        },
+        {
+          "id": "s2.not",
+          "line": 6
+        },
+        {
+          "id": "s2.not",
+          "line": 7
+        },
+        {
+          "id": "s2.not",
+          "line": 8
+        },
+        {
+          "id": "s2.not",
+          "line": 9
+        },
+        {
+          "id": "s2.not",
+          "line": 10
+        },
+        {
+          "id": "s2.not",
+          "line": 11
+        },
+        {
+          "id": "s2.not",
+          "line": 12
+        }
+      ]
+    },
+    "error": {
+      "description": "单参任意值，类型错误不适用",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-66",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.not",
+          "line": 1
+        },
+        {
+          "id": "s2.not",
+          "line": 2
+        },
+        {
+          "id": "s2.not",
+          "line": 3
+        },
+        {
+          "id": "s2.not",
+          "line": 4
+        },
+        {
+          "id": "s2.not",
+          "line": 5
+        },
+        {
+          "id": "s2.not",
+          "line": 6
+        },
+        {
+          "id": "s2.not",
+          "line": 7
+        },
+        {
+          "id": "s2.not",
+          "line": 8
+        },
+        {
+          "id": "s2.not",
+          "line": 9
+        },
+        {
+          "id": "s2.not",
+          "line": 10
+        },
+        {
+          "id": "s2.not",
+          "line": 11
+        },
+        {
+          "id": "s2.not",
+          "line": 12
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "array",
+    "normal": {
+      "description": "空/混合数组，连接浅拷贝、重复后子数组共享",
+      "refs": [
+        {
+          "id": "s2.array",
+          "line": 1
+        },
+        {
+          "id": "s2.array",
+          "line": 2
+        },
+        {
+          "id": "s2.array",
+          "line": 7
+        },
+        {
+          "id": "s2.array",
+          "line": 9
+        },
+        {
+          "id": "s2.array",
+          "line": 12
+        }
+      ]
+    },
+    "error": {
+      "description": "不适用：任意数量任意值，无自身数量或类型错误；元素求值错误仍传播",
+      "refs": []
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.array",
+          "line": 1
+        },
+        {
+          "id": "s2.array",
+          "line": 2
+        },
+        {
+          "id": "s2.array",
+          "line": 7
+        },
+        {
+          "id": "s2.array",
+          "line": 9
+        },
+        {
+          "id": "s2.array",
+          "line": 12
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "record",
+    "normal": {
+      "description": "空、重复键、nil/函数/布尔键、嵌套及别名",
+      "refs": [
+        {
+          "id": "s2.record",
+          "line": 1
+        },
+        {
+          "id": "s2.record",
+          "line": 2
+        },
+        {
+          "id": "s2.record",
+          "line": 5
+        },
+        {
+          "id": "s2.record",
+          "line": 6
+        },
+        {
+          "id": "s2.record",
+          "line": 7
+        },
+        {
+          "id": "s2.record",
+          "line": 8
+        },
+        {
+          "id": "s2.record",
+          "line": 11
+        }
+      ]
+    },
+    "error": {
+      "description": "奇数参数、数组/结构不可哈希键",
+      "refs": [
+        {
+          "id": "original.record",
+          "line": 1
+        },
+        {
+          "id": "s1.key-unhashable",
+          "line": 1
+        },
+        {
+          "id": "s2.record-key-record",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.record",
+          "line": 1
+        },
+        {
+          "id": "s2.record",
+          "line": 2
+        },
+        {
+          "id": "s2.record",
+          "line": 5
+        },
+        {
+          "id": "s2.record",
+          "line": 6
+        },
+        {
+          "id": "s2.record",
+          "line": 7
+        },
+        {
+          "id": "s2.record",
+          "line": 8
+        },
+        {
+          "id": "s2.record",
+          "line": 11
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "get",
+    "normal": {
+      "description": "数组/字符串首尾、正负/布尔索引及结构键",
+      "refs": [
+        {
+          "id": "s2.get",
+          "line": 2
+        },
+        {
+          "id": "s2.get",
+          "line": 3
+        },
+        {
+          "id": "s2.get",
+          "line": 4
+        },
+        {
+          "id": "s2.get",
+          "line": 5
+        },
+        {
+          "id": "s2.get",
+          "line": 6
+        },
+        {
+          "id": "s2.get",
+          "line": 7
+        },
+        {
+          "id": "s2.get",
+          "line": 8
+        },
+        {
+          "id": "s2.get",
+          "line": 9
+        }
+      ]
+    },
+    "error": {
+      "description": "越界、缺键、非法容器/索引/键",
+      "refs": [
+        {
+          "id": "s1.index-low",
+          "line": 1
+        },
+        {
+          "id": "s1.index-type",
+          "line": 1
+        },
+        {
+          "id": "s1.key-missing",
+          "line": 1
+        },
+        {
+          "id": "s2.get-high",
+          "line": 1
+        },
+        {
+          "id": "s2.get-string-high",
+          "line": 1
+        },
+        {
+          "id": "s2.get-string-empty",
+          "line": 1
+        },
+        {
+          "id": "s2.get-type",
+          "line": 1
+        },
+        {
+          "id": "s2.get-key-array",
+          "line": 1
+        },
+        {
+          "id": "s2.get-key-record",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-68",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.get",
+          "line": 2
+        },
+        {
+          "id": "s2.get",
+          "line": 3
+        },
+        {
+          "id": "s2.get",
+          "line": 4
+        },
+        {
+          "id": "s2.get",
+          "line": 5
+        },
+        {
+          "id": "s2.get",
+          "line": 6
+        },
+        {
+          "id": "s2.get",
+          "line": 7
+        },
+        {
+          "id": "s2.get",
+          "line": 8
+        },
+        {
+          "id": "s2.get",
+          "line": 9
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "put",
+    "normal": {
+      "description": "数组更新、结构新增/覆盖、返回值及参数引用",
+      "refs": [
+        {
+          "id": "s2.put",
+          "line": 2
+        },
+        {
+          "id": "s2.put",
+          "line": 3
+        },
+        {
+          "id": "s2.put",
+          "line": 4
+        },
+        {
+          "id": "s2.put",
+          "line": 6
+        },
+        {
+          "id": "s2.put",
+          "line": 8
+        },
+        {
+          "id": "s2.put",
+          "line": 11
+        }
+      ]
+    },
+    "error": {
+      "description": "字符串不可变、正负越界、非法索引/键",
+      "refs": [
+        {
+          "id": "s1.put-string",
+          "line": 1
+        },
+        {
+          "id": "s2.put-high",
+          "line": 1
+        },
+        {
+          "id": "s2.put-low",
+          "line": 1
+        },
+        {
+          "id": "s2.put-index-type",
+          "line": 1
+        },
+        {
+          "id": "s2.put-key-array",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-69",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.put",
+          "line": 2
+        },
+        {
+          "id": "s2.put",
+          "line": 3
+        },
+        {
+          "id": "s2.put",
+          "line": 4
+        },
+        {
+          "id": "s2.put",
+          "line": 6
+        },
+        {
+          "id": "s2.put",
+          "line": 8
+        },
+        {
+          "id": "s2.put",
+          "line": 11
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "push",
+    "normal": {
+      "description": "空数组追加、返回 nil、别名和嵌套引用",
+      "refs": [
+        {
+          "id": "s2.push",
+          "line": 3
+        },
+        {
+          "id": "s2.push",
+          "line": 4
+        },
+        {
+          "id": "s2.push",
+          "line": 8
+        }
+      ]
+    },
+    "error": {
+      "description": "非数组类型",
+      "refs": [
+        {
+          "id": "s1.push-type",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-70",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.push",
+          "line": 3
+        },
+        {
+          "id": "s2.push",
+          "line": 4
+        },
+        {
+          "id": "s2.push",
+          "line": 8
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "pop",
+    "normal": {
+      "description": "尾部顺序及弹出至空",
+      "refs": [
+        {
+          "id": "s2.pop",
+          "line": 2
+        },
+        {
+          "id": "s2.pop",
+          "line": 3
+        },
+        {
+          "id": "s2.pop",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "空数组和非数组",
+      "refs": [
+        {
+          "id": "s1.pop-empty",
+          "line": 1
+        },
+        {
+          "id": "s2.pop-type",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-71",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.pop",
+          "line": 2
+        },
+        {
+          "id": "s2.pop",
+          "line": 3
+        },
+        {
+          "id": "s2.pop",
+          "line": 4
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "len",
+    "normal": {
+      "description": "空容器、Unicode 码点、重复键长度",
+      "refs": [
+        {
+          "id": "s2.len",
+          "line": 1
+        },
+        {
+          "id": "s2.len",
+          "line": 2
+        },
+        {
+          "id": "s2.len",
+          "line": 3
+        },
+        {
+          "id": "s2.len",
+          "line": 4
+        },
+        {
+          "id": "s2.len",
+          "line": 5
+        },
+        {
+          "id": "s2.len",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "非容器类型",
+      "refs": [
+        {
+          "id": "s1.len-type",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-67",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.len",
+          "line": 1
+        },
+        {
+          "id": "s2.len",
+          "line": 2
+        },
+        {
+          "id": "s2.len",
+          "line": 3
+        },
+        {
+          "id": "s2.len",
+          "line": 4
+        },
+        {
+          "id": "s2.len",
+          "line": 5
+        },
+        {
+          "id": "s2.len",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "int",
+    "normal": {
+      "description": "布尔、整数、带空白符号下划线字符串、Unicode 数字、负浮点截断",
+      "refs": [
+        {
+          "id": "s2.int",
+          "line": 1
+        },
+        {
+          "id": "s2.int",
+          "line": 2
+        },
+        {
+          "id": "s2.int",
+          "line": 3
+        },
+        {
+          "id": "s2.int",
+          "line": 4
+        },
+        {
+          "id": "s2.int",
+          "line": 5
+        },
+        {
+          "id": "s2.int",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "非法字符串、类型、Infinity/NaN",
+      "refs": [
+        {
+          "id": "s1.int-bad",
+          "line": 1
+        },
+        {
+          "id": "s2.int-type",
+          "line": 1
+        },
+        {
+          "id": "s2.int-infinity",
+          "line": 1
+        },
+        {
+          "id": "s2.int-nan",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-73",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.int",
+          "line": 1
+        },
+        {
+          "id": "s2.int",
+          "line": 2
+        },
+        {
+          "id": "s2.int",
+          "line": 3
+        },
+        {
+          "id": "s2.int",
+          "line": 4
+        },
+        {
+          "id": "s2.int",
+          "line": 5
+        },
+        {
+          "id": "s2.int",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "str",
+    "normal": {
+      "description": "布尔/nil/数字/字符串/数组表示，函数仅断言非空",
+      "refs": [
+        {
+          "id": "s2.str",
+          "line": 1
+        },
+        {
+          "id": "s2.str",
+          "line": 2
+        },
+        {
+          "id": "s2.str",
+          "line": 3
+        },
+        {
+          "id": "s2.str",
+          "line": 4
+        },
+        {
+          "id": "s2.str",
+          "line": 5
+        },
+        {
+          "id": "s2.str",
+          "line": 6
+        },
+        {
+          "id": "s2.str",
+          "line": 7
+        }
+      ]
+    },
+    "error": {
+      "description": "任意值可表示，无一般类型错误；函数地址不做稳定性断言",
+      "refs": [
+        {
+          "id": "s1.builtin-arity-72",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.str",
+          "line": 1
+        },
+        {
+          "id": "s2.str",
+          "line": 2
+        },
+        {
+          "id": "s2.str",
+          "line": 3
+        },
+        {
+          "id": "s2.str",
+          "line": 4
+        },
+        {
+          "id": "s2.str",
+          "line": 5
+        },
+        {
+          "id": "s2.str",
+          "line": 6
+        },
+        {
+          "id": "s2.str",
+          "line": 7
+        }
+      ]
+    },
+    "limits": "函数文本地址、OS 权限差异不作稳定预期；文件错误用可复现夹具。"
+  },
+  {
+    "feature": "say",
+    "normal": {
+      "description": "零参返回 nil、空格分隔中文/布尔/nil、内嵌换行",
+      "refs": [
+        {
+          "id": "s2.say",
+          "line": 1
+        }
+      ]
+    },
+    "error": {
+      "description": "不适用：任意数量任意值，无自身数量/一般类型错误",
+      "refs": []
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.say",
+          "line": 1
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "ask",
+    "normal": {
+      "description": "提示无换行、中文输入、移除行尾、空行",
+      "refs": [
+        {
+          "id": "s2.ask",
+          "line": 2
+        },
+        {
+          "id": "s2.ask",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "非字符串和 EOF（保留已输出提示）",
+      "refs": [
+        {
+          "id": "s1.ask-type",
+          "line": 1
+        },
+        {
+          "id": "s1.ask-eof",
+          "line": 1
+        },
+        {
+          "id": "s2.ask-eof-prompt",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-74",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.ask",
+          "line": 2
+        },
+        {
+          "id": "s2.ask",
+          "line": 4
+        },
+        {
+          "id": "s2.ask-final-line",
+          "line": 1
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "read",
+    "normal": {
+      "description": "临时相对路径、中文换行、空文件",
+      "refs": [
+        {
+          "id": "s2.read",
+          "line": 1
+        },
+        {
+          "id": "s2.read",
+          "line": 2
+        }
+      ]
+    },
+    "error": {
+      "description": "不存在、路径类型及非法 UTF-8",
+      "refs": [
+        {
+          "id": "s1.read-missing",
+          "line": 1
+        },
+        {
+          "id": "s2.read-type",
+          "line": 1
+        },
+        {
+          "id": "s2.read-invalid-utf8",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-76",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.read",
+          "line": 1
+        },
+        {
+          "id": "s2.read",
+          "line": 2
+        }
+      ]
+    },
+    "limits": "函数文本地址、OS 权限差异不作稳定预期；文件错误用可复现夹具。"
+  },
+  {
+    "feature": "write",
+    "normal": {
+      "description": "覆盖缩短、字符数（含 Unicode）、空文件及子目录相对路径；驱动独立核对内容",
+      "refs": [
+        {
+          "id": "s2.write",
+          "line": 1
+        },
+        {
+          "id": "s2.write",
+          "line": 2
+        },
+        {
+          "id": "s2.write",
+          "line": 3
+        },
+        {
+          "id": "s2.write",
+          "line": 4
+        },
+        {
+          "id": "s2.write",
+          "line": 5
+        }
+      ]
+    },
+    "error": {
+      "description": "路径/内容类型、缺父目录",
+      "refs": [
+        {
+          "id": "s1.write-type",
+          "line": 1
+        },
+        {
+          "id": "s2.write-path-type",
+          "line": 1
+        },
+        {
+          "id": "s2.write-missing-parent",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-77",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.write",
+          "line": 1
+        },
+        {
+          "id": "s2.write",
+          "line": 2
+        },
+        {
+          "id": "s2.write",
+          "line": 3
+        },
+        {
+          "id": "s2.write",
+          "line": 4
+        },
+        {
+          "id": "s2.write",
+          "line": 5
+        }
+      ]
+    },
+    "limits": "函数文本地址、OS 权限差异不作稳定预期；文件错误用可复现夹具。"
+  },
+  {
+    "feature": "json",
+    "normal": {
+      "description": "嵌套往返、Unicode 保留、空容器、数值键转字符串",
+      "refs": [
+        {
+          "id": "s2.json",
+          "line": 2
+        },
+        {
+          "id": "s2.json",
+          "line": 3
+        },
+        {
+          "id": "s2.json",
+          "line": 4
+        },
+        {
+          "id": "s2.json",
+          "line": 5
+        },
+        {
+          "id": "s2.json",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "函数值、循环容器、函数键",
+      "refs": [
+        {
+          "id": "s1.json-function",
+          "line": 1
+        },
+        {
+          "id": "s1.json-cycle",
+          "line": 1
+        },
+        {
+          "id": "s2.json-key-function",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-78",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.json",
+          "line": 2
+        },
+        {
+          "id": "s2.json",
+          "line": 3
+        },
+        {
+          "id": "s2.json",
+          "line": 4
+        },
+        {
+          "id": "s2.json",
+          "line": 5
+        },
+        {
+          "id": "s2.json",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "unjson",
+    "normal": {
+      "description": "全部 JSON 基本值、重复键最后值、NaN/正负 Infinity 扩展",
+      "refs": [
+        {
+          "id": "s2.unjson",
+          "line": 1
+        },
+        {
+          "id": "s2.unjson",
+          "line": 2
+        },
+        {
+          "id": "s2.unjson",
+          "line": 3
+        },
+        {
+          "id": "s2.unjson",
+          "line": 4
+        },
+        {
+          "id": "s2.unjson",
+          "line": 5
+        },
+        {
+          "id": "s2.unjson",
+          "line": 6
+        },
+        {
+          "id": "s2.unjson",
+          "line": 7
+        },
+        {
+          "id": "s2.unjson",
+          "line": 8
+        },
+        {
+          "id": "s2.unjson",
+          "line": 9
+        },
+        {
+          "id": "s2.unjson",
+          "line": 10
+        },
+        {
+          "id": "s2.unjson",
+          "line": 12
+        },
+        {
+          "id": "s2.unjson",
+          "line": 13
+        },
+        {
+          "id": "s2.unjson",
+          "line": 14
+        }
+      ]
+    },
+    "error": {
+      "description": "非法 JSON、非字符串、尾随数据",
+      "refs": [
+        {
+          "id": "s1.json-bad",
+          "line": 1
+        },
+        {
+          "id": "s2.unjson-type",
+          "line": 1
+        },
+        {
+          "id": "s2.unjson-trailing",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-79",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.unjson",
+          "line": 1
+        },
+        {
+          "id": "s2.unjson",
+          "line": 2
+        },
+        {
+          "id": "s2.unjson",
+          "line": 3
+        },
+        {
+          "id": "s2.unjson",
+          "line": 4
+        },
+        {
+          "id": "s2.unjson",
+          "line": 5
+        },
+        {
+          "id": "s2.unjson",
+          "line": 6
+        },
+        {
+          "id": "s2.unjson",
+          "line": 7
+        },
+        {
+          "id": "s2.unjson",
+          "line": 8
+        },
+        {
+          "id": "s2.unjson",
+          "line": 9
+        },
+        {
+          "id": "s2.unjson",
+          "line": 10
+        },
+        {
+          "id": "s2.unjson",
+          "line": 12
+        },
+        {
+          "id": "s2.unjson",
+          "line": 13
+        },
+        {
+          "id": "s2.unjson",
+          "line": 14
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "assert",
+    "normal": {
+      "description": "真值返回 true、字符串/数组/函数真值",
+      "refs": [
+        {
+          "id": "s2.assert",
+          "line": 1
+        },
+        {
+          "id": "s2.assert",
+          "line": 2
+        },
+        {
+          "id": "s2.assert",
+          "line": 3
+        },
+        {
+          "id": "s2.assert",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "假值抛出 assertion failed",
+      "refs": [
+        {
+          "id": "original.assert",
+          "line": 1
+        },
+        {
+          "id": "s1.builtin-arity-75",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "专用脚本中的空值/边界/兼容性断言",
+      "refs": [
+        {
+          "id": "s2.assert",
+          "line": 1
+        },
+        {
+          "id": "s2.assert",
+          "line": 2
+        },
+        {
+          "id": "s2.assert",
+          "line": 3
+        },
+        {
+          "id": "s2.assert",
+          "line": 4
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "let",
+    "normal": {
+      "description": "当前环境绑定、局部遮蔽、do/if 无作用域",
+      "refs": [
+        {
+          "id": "s2.let",
+          "line": 1
+        },
+        {
+          "id": "s2.let",
+          "line": 2
+        },
+        {
+          "id": "s2.let",
+          "line": 3
+        },
+        {
+          "id": "s2.let",
+          "line": 4
+        },
+        {
+          "id": "s2.let",
+          "line": 6
+        },
+        {
+          "id": "s2.let",
+          "line": 8
+        }
+      ]
+    },
+    "error": {
+      "description": "重复/非法/保留名称及数量；检查绑定先于 RHS；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "original.duplicate",
+          "line": 1
+        },
+        {
+          "id": "s1.let-type",
+          "line": 1
+        },
+        {
+          "id": "s1.reserved",
+          "line": 1
+        },
+        {
+          "id": "s2.let-arity",
+          "line": 1
+        },
+        {
+          "id": "s2.binding-before-rhs",
+          "line": 1
+        },
+        {
+          "id": "s1.string-let",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.let",
+          "line": 1
+        },
+        {
+          "id": "s2.let",
+          "line": 2
+        },
+        {
+          "id": "s2.let",
+          "line": 3
+        },
+        {
+          "id": "s2.let",
+          "line": 4
+        },
+        {
+          "id": "s2.let",
+          "line": 6
+        },
+        {
+          "id": "s2.let",
+          "line": 8
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "set",
+    "normal": {
+      "description": "最近绑定更新、返回值、参数遮蔽、内置常量可更新",
+      "refs": [
+        {
+          "id": "s2.set",
+          "line": 2
+        },
+        {
+          "id": "s2.set",
+          "line": 4
+        },
+        {
+          "id": "s2.set",
+          "line": 5
+        },
+        {
+          "id": "s2.set",
+          "line": 6
+        },
+        {
+          "id": "s2.set",
+          "line": 7
+        },
+        {
+          "id": "s2.set",
+          "line": 9
+        }
+      ]
+    },
+    "error": {
+      "description": "未定义/非法/保留名称及数量，先验证绑定；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "original.binding",
+          "line": 1
+        },
+        {
+          "id": "s1.set-arity",
+          "line": 1
+        },
+        {
+          "id": "s2.set-type",
+          "line": 1
+        },
+        {
+          "id": "s2.set-reserved",
+          "line": 1
+        },
+        {
+          "id": "s2.set-before-rhs",
+          "line": 1
+        },
+        {
+          "id": "s1.string-set",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.set",
+          "line": 2
+        },
+        {
+          "id": "s2.set",
+          "line": 4
+        },
+        {
+          "id": "s2.set",
+          "line": 5
+        },
+        {
+          "id": "s2.set",
+          "line": 6
+        },
+        {
+          "id": "s2.set",
+          "line": 7
+        },
+        {
+          "id": "s2.set",
+          "line": 9
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "fn",
+    "normal": {
+      "description": "零参、普通参数、最后值、递归、独立闭包及捕获更新",
+      "refs": [
+        {
+          "id": "s2.fn",
+          "line": 2
+        },
+        {
+          "id": "s2.fn",
+          "line": 4
+        },
+        {
+          "id": "s2.fn",
+          "line": 6
+        },
+        {
+          "id": "s2.fn",
+          "line": 7
+        },
+        {
+          "id": "s2.fn",
+          "line": 11
+        },
+        {
+          "id": "s2.fn",
+          "line": 12
+        },
+        {
+          "id": "s2.fn",
+          "line": 13
+        }
+      ]
+    },
+    "error": {
+      "description": "函数/调用数量、参数类型/重复/保留、无函数体；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s1.zero-arity",
+          "line": 1
+        },
+        {
+          "id": "s1.normal-arity",
+          "line": 1
+        },
+        {
+          "id": "s1.duplicate-param",
+          "line": 1
+        },
+        {
+          "id": "s1.invalid-param",
+          "line": 1
+        },
+        {
+          "id": "s1.nested-param",
+          "line": 1
+        },
+        {
+          "id": "s1.empty-body",
+          "line": 1
+        },
+        {
+          "id": "s1.fn-type",
+          "line": 1
+        },
+        {
+          "id": "s1.reserved-param",
+          "line": 1
+        },
+        {
+          "id": "s2.fn-too-many",
+          "line": 1
+        },
+        {
+          "id": "s1.string-fn",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.fn",
+          "line": 2
+        },
+        {
+          "id": "s2.fn",
+          "line": 4
+        },
+        {
+          "id": "s2.fn",
+          "line": 6
+        },
+        {
+          "id": "s2.fn",
+          "line": 7
+        },
+        {
+          "id": "s2.fn",
+          "line": 11
+        },
+        {
+          "id": "s2.fn",
+          "line": 12
+        },
+        {
+          "id": "s2.fn",
+          "line": 13
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "if",
+    "normal": {
+      "description": "两分支、仅执行选中分支、多步 do 和容器真值",
+      "refs": [
+        {
+          "id": "s2.if",
+          "line": 1
+        },
+        {
+          "id": "s2.if",
+          "line": 2
+        },
+        {
+          "id": "s2.if",
+          "line": 3
+        },
+        {
+          "id": "s2.if",
+          "line": 4
+        }
+      ]
+    },
+    "error": {
+      "description": "参数过少/过多；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s1.if-arity",
+          "line": 1
+        },
+        {
+          "id": "s2.if-too-many",
+          "line": 1
+        },
+        {
+          "id": "s1.string-if",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.if",
+          "line": 1
+        },
+        {
+          "id": "s2.if",
+          "line": 2
+        },
+        {
+          "id": "s2.if",
+          "line": 3
+        },
+        {
+          "id": "s2.if",
+          "line": 4
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "while",
+    "normal": {
+      "description": "零次/多次、条件重测、嵌套循环、nil 返回、无局部作用域",
+      "refs": [
+        {
+          "id": "s2.while",
+          "line": 2
+        },
+        {
+          "id": "s2.while",
+          "line": 3
+        },
+        {
+          "id": "s2.while",
+          "line": 10
+        },
+        {
+          "id": "s2.while",
+          "line": 11
+        },
+        {
+          "id": "s2.while",
+          "line": 13
+        }
+      ]
+    },
+    "error": {
+      "description": "缺体、重复定义循环变量；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s1.while-arity",
+          "line": 1
+        },
+        {
+          "id": "s2.while-duplicate",
+          "line": 2
+        },
+        {
+          "id": "s1.string-while",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零次循环返回 nil 且 n 不变（第2/3行）；嵌套循环累计6次（第10/11行）；循环定义可在外部读取（第13行）",
+      "refs": [
+        {
+          "id": "s2.while",
+          "line": 2
+        },
+        {
+          "id": "s2.while",
+          "line": 3
+        },
+        {
+          "id": "s2.while",
+          "line": 10
+        },
+        {
+          "id": "s2.while",
+          "line": 11
+        },
+        {
+          "id": "s2.while",
+          "line": 13
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "do",
+    "normal": {
+      "description": "顺序副作用、最后值和零参 nil",
+      "refs": [
+        {
+          "id": "s2.do",
+          "line": 1
+        },
+        {
+          "id": "s2.do",
+          "line": 2
+        },
+        {
+          "id": "s2.do",
+          "line": 4
+        },
+        {
+          "id": "s2.do",
+          "line": 5
+        }
+      ]
+    },
+    "error": {
+      "description": "已执行子表达式错误传播；任意数量所以自身数量错误不适用；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s2.do-error",
+          "line": 1
+        },
+        {
+          "id": "s1.string-do",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.do",
+          "line": 1
+        },
+        {
+          "id": "s2.do",
+          "line": 2
+        },
+        {
+          "id": "s2.do",
+          "line": 4
+        },
+        {
+          "id": "s2.do",
+          "line": 5
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "and",
+    "normal": {
+      "description": "空参数 true、顺序求值、返回布尔、短路副作用",
+      "refs": [
+        {
+          "id": "s2.and",
+          "line": 1
+        },
+        {
+          "id": "s2.and",
+          "line": 3
+        },
+        {
+          "id": "s2.and",
+          "line": 4
+        },
+        {
+          "id": "s2.and",
+          "line": 5
+        },
+        {
+          "id": "s2.and",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "实际求值参数错误传播；任意数量所以自身数量错误不适用；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s2.and-error",
+          "line": 1
+        },
+        {
+          "id": "s1.string-and",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.and",
+          "line": 1
+        },
+        {
+          "id": "s2.and",
+          "line": 3
+        },
+        {
+          "id": "s2.and",
+          "line": 4
+        },
+        {
+          "id": "s2.and",
+          "line": 5
+        },
+        {
+          "id": "s2.and",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "or",
+    "normal": {
+      "description": "空参数 false、顺序求值、返回布尔、短路副作用",
+      "refs": [
+        {
+          "id": "s2.or",
+          "line": 1
+        },
+        {
+          "id": "s2.or",
+          "line": 3
+        },
+        {
+          "id": "s2.or",
+          "line": 4
+        },
+        {
+          "id": "s2.or",
+          "line": 5
+        },
+        {
+          "id": "s2.or",
+          "line": 6
+        }
+      ]
+    },
+    "error": {
+      "description": "实际求值参数错误传播；任意数量所以自身数量错误不适用；字符串不能触发语法",
+      "refs": [
+        {
+          "id": "s2.or-error",
+          "line": 1
+        },
+        {
+          "id": "s1.string-or",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "零参/空值/局部边界见专用程序",
+      "refs": [
+        {
+          "id": "s2.or",
+          "line": 1
+        },
+        {
+          "id": "s2.or",
+          "line": 3
+        },
+        {
+          "id": "s2.or",
+          "line": 4
+        },
+        {
+          "id": "s2.or",
+          "line": 5
+        },
+        {
+          "id": "s2.or",
+          "line": 6
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "词法与字符串",
+    "normal": {
+      "description": "整数、正负号、下划线、前导零、名称大小写/Unicode、JSON 全部转义、代理对",
+      "refs": [
+        {
+          "id": "s2.lexical",
+          "line": 3
+        },
+        {
+          "id": "s2.lexical",
+          "line": 4
+        },
+        {
+          "id": "s2.lexical",
+          "line": 5
+        },
+        {
+          "id": "s2.lexical",
+          "line": 6
+        },
+        {
+          "id": "s2.lexical",
+          "line": 9
+        },
+        {
+          "id": "s2.lexical",
+          "line": 10
+        },
+        {
+          "id": "s2.lexical",
+          "line": 11
+        },
+        {
+          "id": "s2.lexical",
+          "line": 12
+        },
+        {
+          "id": "s1.semantics",
+          "line": 1
+        },
+        {
+          "id": "s1.semantics",
+          "line": 2
+        },
+        {
+          "id": "s1.semantics",
+          "line": 3
+        },
+        {
+          "id": "s1.semantics",
+          "line": 4
+        },
+        {
+          "id": "s1.semantics",
+          "line": 7
+        },
+        {
+          "id": "s1.semantics",
+          "line": 8
+        },
+        {
+          "id": "s1.semantics",
+          "line": 9
+        },
+        {
+          "id": "s1.semantics",
+          "line": 10
+        },
+        {
+          "id": "s1.semantics",
+          "line": 12
+        },
+        {
+          "id": "s1.semantics",
+          "line": 13
+        },
+        {
+          "id": "s1.semantics",
+          "line": 14
+        },
+        {
+          "id": "s1.semantics",
+          "line": 17
+        },
+        {
+          "id": "s1.semantics",
+          "line": 18
+        },
+        {
+          "id": "s1.semantics",
+          "line": 21
+        },
+        {
+          "id": "s1.semantics",
+          "line": 23
+        },
+        {
+          "id": "s1.semantics",
+          "line": 24
+        },
+        {
+          "id": "s1.semantics",
+          "line": 25
+        },
+        {
+          "id": "s1.semantics",
+          "line": 28
+        },
+        {
+          "id": "s1.semantics",
+          "line": 31
+        },
+        {
+          "id": "s1.semantics",
+          "line": 32
+        },
+        {
+          "id": "s1.semantics",
+          "line": 33
+        },
+        {
+          "id": "s1.semantics",
+          "line": 34
+        },
+        {
+          "id": "s1.semantics",
+          "line": 35
+        },
+        {
+          "id": "s1.semantics",
+          "line": 36
+        },
+        {
+          "id": "s1.semantics",
+          "line": 37
+        },
+        {
+          "id": "s1.semantics",
+          "line": 38
+        },
+        {
+          "id": "s1.semantics",
+          "line": 39
+        },
+        {
+          "id": "s1.semantics",
+          "line": 40
+        },
+        {
+          "id": "s1.semantics",
+          "line": 41
+        },
+        {
+          "id": "s1.semantics",
+          "line": 42
+        },
+        {
+          "id": "s1.semantics",
+          "line": 43
+        },
+        {
+          "id": "s1.semantics",
+          "line": 48
+        },
+        {
+          "id": "s1.semantics",
+          "line": 50
+        },
+        {
+          "id": "s1.semantics",
+          "line": 51
+        },
+        {
+          "id": "s1.semantics",
+          "line": 52
+        },
+        {
+          "id": "s1.semantics",
+          "line": 53
+        },
+        {
+          "id": "s1.semantics",
+          "line": 54
+        },
+        {
+          "id": "s1.semantics",
+          "line": 55
+        },
+        {
+          "id": "s1.semantics",
+          "line": 56
+        },
+        {
+          "id": "s1.semantics",
+          "line": 57
+        },
+        {
+          "id": "s1.semantics",
+          "line": 58
+        }
+      ]
+    },
+    "error": {
+      "description": "非法数字与字符串",
+      "refs": [
+        {
+          "id": "s1.number-suffix",
+          "line": 1
+        },
+        {
+          "id": "s1.number-double-underscore",
+          "line": 1
+        },
+        {
+          "id": "s1.number-trailing-underscore",
+          "line": 1
+        },
+        {
+          "id": "s1.number-float",
+          "line": 1
+        },
+        {
+          "id": "s1.number-hex",
+          "line": 1
+        },
+        {
+          "id": "s1.number-unicode-digit",
+          "line": 1
+        },
+        {
+          "id": "s1.number-signed-bad",
+          "line": 1
+        },
+        {
+          "id": "s2.number-exponent",
+          "line": 1
+        },
+        {
+          "id": "s1.bad-escape",
+          "line": 1
+        },
+        {
+          "id": "s1.unterminated-string",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "空程序、注释边界、无需空格、双引号边界",
+      "refs": [
+        {
+          "id": "s2.empty-source",
+          "line": 1
+        },
+        {
+          "id": "s2.lexical",
+          "line": 3
+        },
+        {
+          "id": "s2.lexical",
+          "line": 4
+        },
+        {
+          "id": "s2.lexical",
+          "line": 5
+        },
+        {
+          "id": "s2.lexical",
+          "line": 6
+        },
+        {
+          "id": "s2.lexical",
+          "line": 9
+        },
+        {
+          "id": "s2.lexical",
+          "line": 10
+        },
+        {
+          "id": "s2.lexical",
+          "line": 11
+        },
+        {
+          "id": "s2.lexical",
+          "line": 12
+        }
+      ]
+    },
+    "limits": "大整数转换上限取决于宿主配置；本阶段不穷举位数上限。"
+  },
+  {
+    "feature": "空列表与语法树",
+    "normal": {
+      "description": "fn 参数空列表合法，空数组由 array 创建",
+      "refs": [
+        {
+          "id": "s2.fn",
+          "line": 2
+        },
+        {
+          "id": "s2.fn",
+          "line": 4
+        },
+        {
+          "id": "s2.fn",
+          "line": 6
+        },
+        {
+          "id": "s2.fn",
+          "line": 7
+        },
+        {
+          "id": "s2.fn",
+          "line": 11
+        },
+        {
+          "id": "s2.fn",
+          "line": 12
+        },
+        {
+          "id": "s2.fn",
+          "line": 13
+        },
+        {
+          "id": "s2.array",
+          "line": 1
+        },
+        {
+          "id": "s2.array",
+          "line": 2
+        },
+        {
+          "id": "s2.array",
+          "line": 7
+        },
+        {
+          "id": "s2.array",
+          "line": 9
+        },
+        {
+          "id": "s2.array",
+          "line": 12
+        }
+      ]
+    },
+    "error": {
+      "description": "普通/函数体空表达式，括号不匹配",
+      "refs": [
+        {
+          "id": "s1.empty",
+          "line": 1
+        },
+        {
+          "id": "s1.empty-expression-body",
+          "line": 1
+        },
+        {
+          "id": "s1.missing-bracket",
+          "line": 1
+        },
+        {
+          "id": "s1.extra-bracket",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "空源合法",
+      "refs": [
+        {
+          "id": "s2.empty-source",
+          "line": 1
+        }
+      ]
+    },
+    "limits": "极深解析的具体阈值依赖宿主，未验证所有深度。"
+  },
+  {
+    "feature": "作用域与闭包",
+    "normal": {
+      "description": "词法作用域、捕获引用、之后定义/更新可见",
+      "refs": [
+        {
+          "id": "s1.semantics",
+          "line": 17
+        },
+        {
+          "id": "s1.semantics",
+          "line": 18
+        },
+        {
+          "id": "s1.semantics",
+          "line": 21
+        },
+        {
+          "id": "s1.semantics",
+          "line": 23
+        },
+        {
+          "id": "s1.semantics",
+          "line": 28
+        }
+      ]
+    },
+    "error": {
+      "description": "局部变量不泄露、函数体未定义、递归超限",
+      "refs": [
+        {
+          "id": "s1.local-scope",
+          "line": 2
+        },
+        {
+          "id": "s1.undefined-location",
+          "line": 2
+        },
+        {
+          "id": "s1.recursion",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "独立计数闭包互不影响：s2.fn 第11/12/13行分别断言 a=1、b=11、a=2；参数遮蔽且不修改外层：s1.semantics 第24/25行断言局部 x=3、外层 x=11。",
+      "refs": [
+        {
+          "id": "s2.fn",
+          "line": 11
+        },
+        {
+          "id": "s2.fn",
+          "line": 12
+        },
+        {
+          "id": "s2.fn",
+          "line": 13
+        },
+        {
+          "id": "s1.semantics",
+          "line": 24
+        },
+        {
+          "id": "s1.semantics",
+          "line": 25
+        }
+      ]
+    },
+    "limits": "递归超限不固定行号，但核对文件和合法正行列。"
+  },
+  {
+    "feature": "求值顺序",
+    "normal": {
+      "description": "头先于从左到右实参；原 S1 顺序数组断言",
+      "refs": [
+        {
+          "id": "s1.semantics",
+          "line": 31
+        },
+        {
+          "id": "s1.semantics",
+          "line": 32
+        }
+      ]
+    },
+    "error": {
+      "description": "不可调用时不执行实参；数量检查在副作用之后；先完整解析；表达式计算所得字符串不能充当调用头（s2.computed-keyword）",
+      "refs": [
+        {
+          "id": "s2.head-before-args",
+          "line": 1
+        },
+        {
+          "id": "s2.arity-after-effects",
+          "line": 1
+        },
+        {
+          "id": "s2.fn-arity-after-effects",
+          "line": 1
+        },
+        {
+          "id": "s2.parse-before-execution",
+          "line": 2
+        },
+        {
+          "id": "s2.computed-keyword",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "绑定检查前不求 RHS，错误不回滚文件和输出",
+      "refs": [
+        {
+          "id": "s2.binding-before-rhs",
+          "line": 2
+        },
+        {
+          "id": "s2.set-before-rhs",
+          "line": 1
+        },
+        {
+          "id": "s2.file-before-error",
+          "line": 1
+        },
+        {
+          "id": "s2.file-before-error",
+          "line": 2
+        },
+        {
+          "id": "s2.file-before-error",
+          "line": 3
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  },
+  {
+    "feature": "诊断位置",
+    "normal": {
+      "description": "成功空 stderr",
+      "refs": [
+        {
+          "id": "original.core",
+          "line": 2
+        },
+        {
+          "id": "original.core",
+          "line": 3
+        },
+        {
+          "id": "original.core",
+          "line": 4
+        },
+        {
+          "id": "original.core",
+          "line": 5
+        },
+        {
+          "id": "original.core",
+          "line": 6
+        },
+        {
+          "id": "original.core",
+          "line": 7
+        },
+        {
+          "id": "original.core",
+          "line": 8
+        },
+        {
+          "id": "original.core",
+          "line": 9
+        },
+        {
+          "id": "original.core",
+          "line": 10
+        },
+        {
+          "id": "original.core",
+          "line": 11
+        },
+        {
+          "id": "original.core",
+          "line": 12
+        },
+        {
+          "id": "original.core",
+          "line": 13
+        },
+        {
+          "id": "original.core",
+          "line": 14
+        },
+        {
+          "id": "original.core",
+          "line": 15
+        },
+        {
+          "id": "original.core",
+          "line": 16
+        },
+        {
+          "id": "original.core",
+          "line": 17
+        },
+        {
+          "id": "original.core",
+          "line": 20
+        },
+        {
+          "id": "original.core",
+          "line": 22
+        },
+        {
+          "id": "original.core",
+          "line": 23
+        },
+        {
+          "id": "original.core",
+          "line": 26
+        },
+        {
+          "id": "original.core",
+          "line": 27
+        },
+        {
+          "id": "original.core",
+          "line": 28
+        },
+        {
+          "id": "original.core",
+          "line": 31
+        },
+        {
+          "id": "original.core",
+          "line": 32
+        },
+        {
+          "id": "original.core",
+          "line": 33
+        },
+        {
+          "id": "original.core",
+          "line": 35
+        },
+        {
+          "id": "original.core",
+          "line": 38
+        },
+        {
+          "id": "original.core",
+          "line": 39
+        },
+        {
+          "id": "original.core",
+          "line": 40
+        }
+      ]
+    },
+    "error": {
+      "description": "体内位置、词法位置、Unicode 码点、tab 为一列",
+      "refs": [
+        {
+          "id": "s1.body-location",
+          "line": 1
+        },
+        {
+          "id": "s1.undefined-location",
+          "line": 1
+        },
+        {
+          "id": "s1.missing-bracket",
+          "line": 1
+        },
+        {
+          "id": "s1.extra-bracket",
+          "line": 1
+        },
+        {
+          "id": "s1.bad-escape",
+          "line": 1
+        },
+        {
+          "id": "s2.unicode-location",
+          "line": 1
+        },
+        {
+          "id": "s2.tab-location",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "源码读取错误 1:1；无宿主 traceback",
+      "refs": [
+        {
+          "id": "cli.invalid-utf8",
+          "line": 1
+        },
+        {
+          "id": "cli.missing",
+          "line": null
+        }
+      ]
+    },
+    "limits": "极深解析回退定位未测；不是运行资源限制测试。"
+  },
+  {
+    "feature": "CLI 与源码加载",
+    "normal": {
+      "description": "正常退出 0、UTF-8/BOM",
+      "refs": [
+        {
+          "id": "cli.bom",
+          "line": 1
+        },
+        {
+          "id": "original.core",
+          "line": 2
+        },
+        {
+          "id": "original.core",
+          "line": 3
+        },
+        {
+          "id": "original.core",
+          "line": 4
+        },
+        {
+          "id": "original.core",
+          "line": 5
+        },
+        {
+          "id": "original.core",
+          "line": 6
+        },
+        {
+          "id": "original.core",
+          "line": 7
+        },
+        {
+          "id": "original.core",
+          "line": 8
+        },
+        {
+          "id": "original.core",
+          "line": 9
+        },
+        {
+          "id": "original.core",
+          "line": 10
+        },
+        {
+          "id": "original.core",
+          "line": 11
+        },
+        {
+          "id": "original.core",
+          "line": 12
+        },
+        {
+          "id": "original.core",
+          "line": 13
+        },
+        {
+          "id": "original.core",
+          "line": 14
+        },
+        {
+          "id": "original.core",
+          "line": 15
+        },
+        {
+          "id": "original.core",
+          "line": 16
+        },
+        {
+          "id": "original.core",
+          "line": 17
+        },
+        {
+          "id": "original.core",
+          "line": 20
+        },
+        {
+          "id": "original.core",
+          "line": 22
+        },
+        {
+          "id": "original.core",
+          "line": 23
+        },
+        {
+          "id": "original.core",
+          "line": 26
+        },
+        {
+          "id": "original.core",
+          "line": 27
+        },
+        {
+          "id": "original.core",
+          "line": 28
+        },
+        {
+          "id": "original.core",
+          "line": 31
+        },
+        {
+          "id": "original.core",
+          "line": 32
+        },
+        {
+          "id": "original.core",
+          "line": 33
+        },
+        {
+          "id": "original.core",
+          "line": 35
+        },
+        {
+          "id": "original.core",
+          "line": 38
+        },
+        {
+          "id": "original.core",
+          "line": 39
+        },
+        {
+          "id": "original.core",
+          "line": 40
+        }
+      ]
+    },
+    "error": {
+      "description": "使用错误退出 2、读取错误退出 1",
+      "refs": [
+        {
+          "id": "cli.no-args",
+          "line": null
+        },
+        {
+          "id": "cli.extra-args",
+          "line": null
+        },
+        {
+          "id": "cli.missing",
+          "line": null
+        },
+        {
+          "id": "cli.invalid-utf8",
+          "line": 1
+        }
+      ]
+    },
+    "boundary": {
+      "description": "空源、带 BOM 中文源",
+      "refs": [
+        {
+          "id": "s2.empty-source",
+          "line": 1
+        },
+        {
+          "id": "cli.bom",
+          "line": 1
+        }
+      ]
+    },
+    "limits": "仅本机 Windows/Python 实测；权限拒绝的 OS 差异不作跨平台断言。"
+  },
+  {
+    "feature": "文档示例",
+    "normal": {
+      "description": "源码/预期与文档同步校验，独立 .zj 运行",
+      "refs": [
+        {
+          "id": "doc.language-1",
+          "line": 1
+        },
+        {
+          "id": "doc.language-1",
+          "line": 2
+        },
+        {
+          "id": "doc.language-1",
+          "line": 4
+        },
+        {
+          "id": "doc.language-2",
+          "line": 4
+        },
+        {
+          "id": "doc.language-2",
+          "line": 6
+        },
+        {
+          "id": "doc.language-3",
+          "line": 3
+        },
+        {
+          "id": "doc.language-3",
+          "line": 4
+        },
+        {
+          "id": "doc.language-3",
+          "line": 6
+        },
+        {
+          "id": "doc.language-4",
+          "line": 3
+        },
+        {
+          "id": "doc.agents-1",
+          "line": 1
+        }
+      ]
+    },
+    "error": {
+      "description": "不适用：公开可运行示例为成功程序，错误示例由独立用例覆盖",
+      "refs": []
+    },
+    "boundary": {
+      "description": "文件示例由驱动核对生成内容",
+      "refs": [
+        {
+          "id": "doc.language-4",
+          "line": 3
+        }
+      ]
+    },
+    "limits": "无额外缺口；非穷尽输入。"
+  }
+]

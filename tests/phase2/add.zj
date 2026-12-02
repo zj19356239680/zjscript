@@ -1,0 +1,6 @@
+[assert [= [+ 2 3] 5]]
+[assert [= [+ true 2] 3]]
+[assert [= [+ [unjson "1.5"] 2] [unjson "3.5"]]]
+[assert [= [+ "" "中"] "中"]]
+[assert [= [+ [array 1] [array 2]] [array 1 2]]]
+[assert [= [+ 999999999999999999999999 1] 1000000000000000000000000]]

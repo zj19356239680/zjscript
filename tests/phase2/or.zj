@@ -1,0 +1,6 @@
+[assert [= [or] false]]
+[let count 0]
+[assert [= [or false "" [set count 1] [set count 2]] true]]
+[assert [= count 1]]
+[assert [= [or 7 missing] true]]
+[assert [= [or nil 0] false]]

@@ -1,0 +1,2 @@
+[assert [= [read "fixture.txt"] "中文\n第二行\n"]]
+[assert [= [read "empty.txt"] ""]]

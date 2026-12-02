@@ -1,0 +1,2 @@
+[let n 0]
+[while [< n 2] [let local 1] [set n [+ n 1]]]

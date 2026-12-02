@@ -1,0 +1,8 @@
+[assert [= [let x 1] 1]]
+[assert [= x 1]]
+[assert [= [[fn [] [let x 2] x]] 2]]
+[assert [= x 1]]
+[do [let y 3]]
+[assert [= y 3]]
+[if true [let z 4] missing]
+[assert [= z 4]]

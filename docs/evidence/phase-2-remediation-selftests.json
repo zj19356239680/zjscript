@@ -1,0 +1,2333 @@
+[
+  {
+    "id": "driver.stdout",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: stdout: expected 'WRONG\\n', got 'first\\n'\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "stdout:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "9b45d23e9cd643bc941716c75180b53e",
+      "started_utc": "2026-12-02T18:21:00.916667+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "stdout: expected 'WRONG\\n', got 'first\\n'"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-_fexuz33",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0814
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-zbam2gl4",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-zkiw3urk\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0802
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "62a3eb5de4156bb817d8cc627eaf0f26253539149f757bd02e489df18adeb06b",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "31bb9e569493dfc85abd6064ba388609cdf8068ae9007b2e3cd5319e26c0586b",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:01.206806+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.exit-code",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: exit code: expected 1, got 0; error reason: missing 'fabricated failure'; error location: expected ZJ\\ error:\\ C:\\\\Users\\\\zhoujian\\\\AppData\\\\Local\\\\Temp\\\\zj\\-driver\\-w82gmddc\\\\first\\.zj:1:1:\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "exit code:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "9e88d58215d449c9a304bfcbc1393a6c",
+      "started_utc": "2026-12-02T18:21:01.356042+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "exit code: expected 1, got 0",
+            "error reason: missing 'fabricated failure'",
+            "error location: expected ZJ\\ error:\\ C:\\\\Users\\\\zhoujian\\\\AppData\\\\Local\\\\Temp\\\\zj\\-driver\\-w82gmddc\\\\first\\.zj:1:1:"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-e8f2gykr",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.083
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-pubvln8t",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-w82gmddc\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0805
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "62a3eb5de4156bb817d8cc627eaf0f26253539149f757bd02e489df18adeb06b",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "62802f9185422338e48859ba56b65b729a9b20ca9215226f684d44bfad8073f3",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:01.629848+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.error-reason",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: error reason: missing 'undefined name: invented'\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "error reason:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "68b3c19cceb34f908ec552dc764a6adf",
+      "started_utc": "2026-12-02T18:21:01.788168+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "error reason: missing 'undefined name: invented'"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-s9ygde_f",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\first.zj"
+          ],
+          "returncode": 1,
+          "stdout": "",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\first.zj:1:1: /: ZeroDivisionError: division by zero\n",
+          "cleaned": true,
+          "seconds": 0.0842
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-_ynh9w4b",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ebadf0ot\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.08
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "82a5cad2246d3d54eca8a4923cedff4092d2387fe49db7e4c6e51590e69b2310",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "a3745fa8f3e1dc63833f09bc5b4da8ddb5446d45cb470a9f0232972f8adf0bc6",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:02.052449+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.missing-file",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ypbudzgz\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ypbudzgz\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ypbudzgz\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: missing case file: first.zj\n",
+    "expected_exit": 2,
+    "expected_issue": "missing case file",
+    "observed_report": {
+      "version": 1,
+      "run_id": "78e2eee4e7c54818ac03005f7864dc0d",
+      "started_utc": "2026-12-02T18:21:02.210011+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ypbudzgz\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: missing case file: first.zj",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:02.349779+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.duplicate-id",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qupyusgf\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qupyusgf\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qupyusgf\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: duplicate ID: first\n",
+    "expected_exit": 2,
+    "expected_issue": "duplicate ID",
+    "observed_report": {
+      "version": 1,
+      "run_id": "a5a20d1f6a7745059a69cb04328d18ce",
+      "started_utc": "2026-12-02T18:21:02.524943+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qupyusgf\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "duplicate ID: first",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:02.666019+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.duplicate-path",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-s2o8ir16\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-s2o8ir16\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-s2o8ir16\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: duplicate path: first.zj\n",
+    "expected_exit": 2,
+    "expected_issue": "duplicate path",
+    "observed_report": {
+      "version": 1,
+      "run_id": "f60c6aa053a74fb4abc43cfcddd0baa9",
+      "started_utc": "2026-12-02T18:21:02.830039+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-s2o8ir16\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "duplicate path: first.zj",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:02.942913+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.empty-list",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ynh_m3pj\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ynh_m3pj\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ynh_m3pj\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: suite: empty or invalid cases list\n",
+    "expected_exit": 2,
+    "expected_issue": "empty or invalid cases",
+    "observed_report": {
+      "version": 1,
+      "run_id": "b13194fd3997452fa132c8f11dfcaa4f",
+      "started_utc": "2026-12-02T18:21:03.095128+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ynh_m3pj\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "suite: empty or invalid cases list",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:03.201833+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.missing-directory",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\missing\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: missing test directory: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\missing\n",
+    "expected_exit": 2,
+    "expected_issue": "missing test directory",
+    "observed_report": {
+      "version": 1,
+      "run_id": "62a57fe1d0d0464b83c349f68dd3ede3",
+      "started_utc": "2026-12-02T18:21:03.349876+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\missing\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "missing test directory: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-xqf302td\\missing",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:03.455998+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.bad-root",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nnc63tux\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nnc63tux\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nnc63tux\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: suite: expected object\n",
+    "expected_exit": 2,
+    "expected_issue": "expected object",
+    "observed_report": {
+      "version": 1,
+      "run_id": "769c39914a7d4999a6c60f18a4fbf32e",
+      "started_utc": "2026-12-02T18:21:03.601448+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nnc63tux\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "suite: expected object",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:03.702909+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.bad-field",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_ryyo6za\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_ryyo6za\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_ryyo6za\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: code must be 0, 1 or 2\n",
+    "expected_exit": 2,
+    "expected_issue": "code must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "a432ff03810c4605865f058113a9a399",
+      "started_utc": "2026-12-02T18:21:03.854295+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_ryyo6za\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: code must be 0, 1 or 2",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:03.959610+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.unknown-field",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-fnxzxzbw\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-fnxzxzbw\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-fnxzxzbw\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: cases[0]: unknown fields ['stdot']\n",
+    "expected_exit": 2,
+    "expected_issue": "unknown fields",
+    "observed_report": {
+      "version": 1,
+      "run_id": "5a0f5d2bac494f759a299544674dcd31",
+      "started_utc": "2026-12-02T18:21:04.114132+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-fnxzxzbw\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "cases[0]: unknown fields ['stdot']",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:04.211240+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.unlisted-file",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-92o9pb21\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-92o9pb21\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-92o9pb21\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: unlisted .zj files (no expectations): orphan.zj\n",
+    "expected_exit": 2,
+    "expected_issue": "unlisted .zj",
+    "observed_report": {
+      "version": 1,
+      "run_id": "5514a4697cf84b6187804656d4836f5f",
+      "started_utc": "2026-12-02T18:21:04.369940+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-92o9pb21\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "unlisted .zj files (no expectations): orphan.zj",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:04.474880+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "TIMEOUT first: timeout\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "timeout",
+    "observed_report": {
+      "version": 1,
+      "run_id": "e91c4864c87240beb5cee71c4016800c",
+      "started_utc": "2026-12-02T18:21:04.627168+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "timeout",
+          "issues": [
+            "timeout"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-ap9u82rp",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\first.zj"
+          ],
+          "returncode": null,
+          "stdout": "",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.5218
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-ivhgfaqs",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-lxmf7ahr\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0823
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "878a399e106b3192b954f71ce6552f1d88961c004c164f51f99c5e404b482017",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "7a3fd06bbc2d36f3d02a6b2d13854f34b4f695034a684b739ecf27085a172d55",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:05.338741+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.continue",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: stdout: expected 'WRONG\\n', got 'first\\n'\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "stdout:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "29150b36ce07440596a45a0a70e7a2b3",
+      "started_utc": "2026-12-02T18:21:05.492455+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "stdout: expected 'WRONG\\n', got 'first\\n'"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-pw3m8sqj",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0887
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-b0818adm",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-qn7tol2e\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.086
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "62a3eb5de4156bb817d8cc627eaf0f26253539149f757bd02e489df18adeb06b",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "31bb9e569493dfc85abd6064ba388609cdf8068ae9007b2e3cd5319e26c0586b",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:05.778850+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.file-content",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: file content: result.txt\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "file content:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "549c56595ebc42dbbe3dec190b876c4a",
+      "started_utc": "2026-12-02T18:21:05.944958+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "file content: result.txt"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-2j6tniir",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0877
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-ra0w55zp",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7bm60v02\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0785
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "2c05f2dd9bfe77951676db89f8ce547e9acc1a4bc032a21e85eb62dbfa651751",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "93df73c072793b3aa99334a95ad197fbf9408d01cdcd50f1c5c826607e85b250",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:06.254729+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.file-exists",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: file existence: missing.txt\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "file existence:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "bc215d1424e64dcd9298c0945e7bdf85",
+      "started_utc": "2026-12-02T18:21:06.412281+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "file existence: missing.txt"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-u9l4vzvi",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0858
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-ea0r68xy",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yywyshek\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.086
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "2c05f2dd9bfe77951676db89f8ce547e9acc1a4bc032a21e85eb62dbfa651751",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "38d83aa61893ce993ee81f2674f57044c7de0aa5c898dc39840b5b993ea4fff8",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:06.709822+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.file-absent",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 1,
+    "stdout": "FAILED first: file existence: result.txt\nSummary: {\"language\": {\"total\": 2, \"passed\": 1}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\report.json\nFAIL\n",
+    "stderr": "",
+    "expected_exit": 1,
+    "expected_issue": "file existence:",
+    "observed_report": {
+      "version": 1,
+      "run_id": "b528a795d8c343289e31ebde0ee8f578",
+      "started_utc": "2026-12-02T18:21:06.863152+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "failed",
+          "issues": [
+            "file existence: result.txt"
+          ],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-9y27s4pe",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0838
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-_ucg6mf3",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-k5_gvj9k\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0922
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "2c05f2dd9bfe77951676db89f8ce547e9acc1a4bc032a21e85eb62dbfa651751",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "2605d01ccb336577a1786f90919451180ff4fb2101efa4f2afafd51c31df7914",
+      "coverage_rows": null,
+      "exit_code": 1,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 1
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:07.152919+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.path-escape",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-9bd_ikvt\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-9bd_ikvt\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-9bd_ikvt\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first.fixtures: path must remain inside its root\n",
+    "expected_exit": 2,
+    "expected_issue": "path must remain",
+    "observed_report": {
+      "version": 1,
+      "run_id": "985c861067a1451e8138f6ee3f1f2e53",
+      "started_utc": "2026-12-02T18:21:07.300691+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-9bd_ikvt\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first.fixtures: path must remain inside its root",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:07.470062+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.invalid-timeout",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nyojo2xq\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nyojo2xq\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nyojo2xq\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "64d844992c714b3a9830b9cc5d6a2ad3",
+      "started_utc": "2026-12-02T18:21:07.615663+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-nyojo2xq\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:07.731706+00:00"
+    },
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.report-overwrite",
+    "status": "passed",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-c77l2t10\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-c77l2t10\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "REPORT ERROR: [Errno 17] File exists: 'C:\\\\Users\\\\zhoujian\\\\AppData\\\\Local\\\\Temp\\\\zj-driver-c77l2t10\\\\report.json'\n",
+    "expected_exit": 2,
+    "expected_issue": "",
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-huge-positive",
+    "status": "passed",
+    "timeout_json": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-om9ao008\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-om9ao008\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-om9ao008\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "b4d1bac234684d28baab9ba6ccbea62c",
+      "started_utc": "2026-12-02T18:21:08.022501+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-om9ao008\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:08.148600+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-huge-negative",
+    "status": "passed",
+    "timeout_json": "-10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yjhwb_a0\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yjhwb_a0\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yjhwb_a0\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "ff679a7395704020a5bea6ac023a4b8b",
+      "started_utc": "2026-12-02T18:21:08.306365+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-yjhwb_a0\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:08.420772+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-zero",
+    "status": "passed",
+    "timeout_json": "0",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-augwnpi2\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-augwnpi2\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-augwnpi2\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "f6b82ab2ffd74cad95fbae4ebbe9fff8",
+      "started_utc": "2026-12-02T18:21:08.596726+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-augwnpi2\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:08.719347+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-over-max",
+    "status": "passed",
+    "timeout_json": "61",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ffx6lbhc\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ffx6lbhc\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ffx6lbhc\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "dbfaba8e40e34ab3b6724c2989e9a997",
+      "started_utc": "2026-12-02T18:21:08.893428+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-ffx6lbhc\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:09.008643+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-over-max-fraction",
+    "status": "passed",
+    "timeout_json": "60.1",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-2ye0iiqo\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-2ye0iiqo\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-2ye0iiqo\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "ed0b71ba00bd4113be27bb9010f35465",
+      "started_utc": "2026-12-02T18:21:09.159457+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-2ye0iiqo\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:09.270800+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-true",
+    "status": "passed",
+    "timeout_json": "true",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_0eclcvc\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_0eclcvc\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_0eclcvc\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "9854030addc74683b1f0384712902327",
+      "started_utc": "2026-12-02T18:21:09.421614+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-_0eclcvc\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:09.523015+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-false",
+    "status": "passed",
+    "timeout_json": "false",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-chkg2qmv\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-chkg2qmv\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-chkg2qmv\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "4f9e7997e5b040588caf2bcc6c598ee9",
+      "started_utc": "2026-12-02T18:21:09.683099+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-chkg2qmv\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:09.776467+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-string",
+    "status": "passed",
+    "timeout_json": "\"1\"",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7nzjwsgi\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7nzjwsgi\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7nzjwsgi\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "403e6892b6dc43a99d488d1abe155edb",
+      "started_utc": "2026-12-02T18:21:09.931250+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-7nzjwsgi\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:10.030699+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-nan",
+    "status": "passed",
+    "timeout_json": "NaN",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-x_e0ju8i\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-x_e0ju8i\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-x_e0ju8i\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "eeb88798c8b34a3abc42775f44a33804",
+      "started_utc": "2026-12-02T18:21:10.192024+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-x_e0ju8i\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:10.294248+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-infinity",
+    "status": "passed",
+    "timeout_json": "Infinity",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-a27sdr8x\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-a27sdr8x\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-a27sdr8x\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "0af3d481c708425e84d07df8a6a43081",
+      "started_utc": "2026-12-02T18:21:10.438487+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-a27sdr8x\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:10.532635+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-negative-infinity",
+    "status": "passed",
+    "timeout_json": "-Infinity",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-6ieg3e8i\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-6ieg3e8i\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 2,
+    "stdout": "Summary: {\"language\": {\"total\": 0, \"passed\": 0}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-6ieg3e8i\\report.json\nFAIL\n",
+    "stderr": "CONFIG ERROR: first: timeout must be finite and in (0, 60]\n",
+    "expected_exit": 2,
+    "expected_issue": "timeout must be",
+    "observed_report": {
+      "version": 1,
+      "run_id": "94d5e5f434ab4f968d782b3817c6dbb8",
+      "started_utc": "2026-12-02T18:21:10.699589+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-6ieg3e8i\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [],
+      "selftests": [],
+      "configuration_error": "first: timeout must be finite and in (0, 60]",
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "exit_code": 2,
+      "summary": {
+        "language": {
+          "total": 0,
+          "passed": 0
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:10.804364+00:00"
+    },
+    "execution_marker_exists": false,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-valid-integer",
+    "status": "passed",
+    "timeout_json": "2",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 0,
+    "stdout": "Summary: {\"language\": {\"total\": 2, \"passed\": 2}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\report.json\nPASS\n",
+    "stderr": "",
+    "expected_exit": 0,
+    "expected_issue": "",
+    "observed_report": {
+      "version": 1,
+      "run_id": "8e4c36973e63468892a299b6f9f02469",
+      "started_utc": "2026-12-02T18:21:10.949766+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-edw89h2l",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0827
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-j4sf6pns",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-hin2dxuf\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0813
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "1eb949ce204bbcee6ac0554cc4fdcb4f3fc93ab03a350f199ba02dc3eed9bebf",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "0c377a70577c25ca8c1bd030ddd30ef2c1abb2866e6056d3761cffbdc38308eb",
+      "coverage_rows": null,
+      "exit_code": 0,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 2
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:11.224806+00:00"
+    },
+    "execution_marker_exists": true,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-valid-fraction",
+    "status": "passed",
+    "timeout_json": "2.5",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 0,
+    "stdout": "Summary: {\"language\": {\"total\": 2, \"passed\": 2}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\report.json\nPASS\n",
+    "stderr": "",
+    "expected_exit": 0,
+    "expected_issue": "",
+    "observed_report": {
+      "version": 1,
+      "run_id": "709648512ba140268a3bb2230943caa6",
+      "started_utc": "2026-12-02T18:21:11.379993+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-bsgcg6s2",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0943
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-jn6k5xsl",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-unhz2b6x\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0986
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "6463bcd32588a7cb0f7b1808eddaa942dc22dafd4d57dd550f3917c31283967d",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "5cca08540f8b794bf9353d7a27d4e05e7dad655dfc3b67ae311fcc9654822cd9",
+      "coverage_rows": null,
+      "exit_code": 0,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 2
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:11.690451+00:00"
+    },
+    "execution_marker_exists": true,
+    "fixture_cleaned": true
+  },
+  {
+    "id": "driver.timeout-valid-max",
+    "status": "passed",
+    "timeout_json": "60",
+    "command": [
+      "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\tests\\run.py",
+      "--suite",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\cases.json",
+      "--report",
+      "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\report.json",
+      "--no-selftest"
+    ],
+    "returncode": 0,
+    "stdout": "Summary: {\"language\": {\"total\": 2, \"passed\": 2}, \"cli\": {\"total\": 0, \"passed\": 0}, \"document\": {\"total\": 0, \"passed\": 0}, \"selftests\": {\"total\": 0, \"passed\": 0}}\nReport: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\report.json\nPASS\n",
+    "stderr": "",
+    "expected_exit": 0,
+    "expected_issue": "",
+    "observed_report": {
+      "version": 1,
+      "run_id": "197801a76b314da4b74b42e439222fd1",
+      "started_utc": "2026-12-02T18:21:11.841442+00:00",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+      "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+      "optimize": 0,
+      "suite": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\cases.json",
+      "interpreter_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+      "cases": [
+        {
+          "id": "first",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-gyhnseks",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\first.zj"
+          ],
+          "returncode": 0,
+          "stdout": "first\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0819
+        },
+        {
+          "id": "later",
+          "category": "language",
+          "status": "passed",
+          "issues": [],
+          "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-case-pqpl8yev",
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-driver-5hbbouch\\later.zj"
+          ],
+          "returncode": 0,
+          "stdout": "later\n",
+          "stderr": "",
+          "cleaned": true,
+          "seconds": 0.0766
+        }
+      ],
+      "selftests": [],
+      "configuration_error": null,
+      "driver_sha256": "f0aa4acff8dfa71da5981a8528094f1567f7980b6311e16663896488027066f5",
+      "selftest_sha256": "45b48646df1bc676e5bbca1b48b8c5789a13fae33ce73e2afc600ebf090f4a09",
+      "source_hashes": {
+        "first.zj": "ffa56211c4c63f594b221d742976139caa612313da8dd5794be36803f9bd9e61",
+        "later.zj": "0cf0b44f4a533128abf17e19514d99a5a34c22d60e4e0f6a80d401aa21c16828"
+      },
+      "suite_sha256": "b236d62836421d0d37869e292221c19ee0f04aa84ebdea2acd5dbc904a04653b",
+      "coverage_rows": null,
+      "exit_code": 0,
+      "summary": {
+        "language": {
+          "total": 2,
+          "passed": 2
+        },
+        "cli": {
+          "total": 0,
+          "passed": 0
+        },
+        "document": {
+          "total": 0,
+          "passed": 0
+        },
+        "selftests": {
+          "total": 0,
+          "passed": 0
+        }
+      },
+      "finished_utc": "2026-12-02T18:21:12.125941+00:00"
+    },
+    "execution_marker_exists": true,
+    "fixture_cleaned": true
+  }
+]

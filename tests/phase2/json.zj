@@ -1,0 +1,6 @@
+[let data [record "中文" [array 1 true false nil [unjson "1.5"]]]]
+[assert [= [unjson [json data]] data]]
+[assert [= [json "中文"] "\"中文\""]]
+[assert [= [json [array]] "[]"]]
+[assert [= [json [record]] "{}"]]
+[assert [= [get [unjson [json [record 1 "one"]]] "1"] "one"]]

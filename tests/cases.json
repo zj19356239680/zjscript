@@ -1,0 +1,2380 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "original.core",
+      "category": "language",
+      "code": 0,
+      "stdout": "PASS\n",
+      "stdin": "",
+      "path": "core.zj"
+    },
+    {
+      "id": "original.io",
+      "category": "language",
+      "code": 0,
+      "stdout": "hello\n",
+      "stdin": "hello\n",
+      "path": "io.zj",
+      "files": {
+        "sample.txt": {
+          "exists": true,
+          "text": "hello"
+        }
+      }
+    },
+    {
+      "id": "original.arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/arity.zj",
+      "error": "+ requires 2 arguments; got 1",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.assert",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/assert.zj",
+      "error": "assertion failed",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.binding",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/binding.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.call",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/call.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.duplicate",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/duplicate.zj",
+      "error": "duplicate binding: a",
+      "location": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "original.index",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/index.zj",
+      "error": "get: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.record",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/record.zj",
+      "error": "record requires key/value pairs",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.syntax",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/syntax.zj",
+      "error": "missing ]",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "original.undefined",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/undefined.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "original.zero",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "errors/zero.zj",
+      "error": "/: ZeroDivisionError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.semantics",
+      "category": "language",
+      "code": 0,
+      "stdout": "PHASE1 PASS\n",
+      "stdin": "",
+      "path": "phase1/semantics.zj"
+    },
+    {
+      "id": "s1.string-let",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-let.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-set",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-set.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-fn",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-fn.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-if",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-if.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-while",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-while.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-do",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-do.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-and",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-and.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.string-or",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/string-or.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.number-suffix",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-suffix.zj",
+      "error": "invalid integer literal: 12abc",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-double-underscore",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-double-underscore.zj",
+      "error": "invalid integer literal: 1__0",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-trailing-underscore",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-trailing-underscore.zj",
+      "error": "invalid integer literal: 1_",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-float",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-float.zj",
+      "error": "invalid integer literal: 1.2",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-hex",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-hex.zj",
+      "error": "invalid integer literal: 0x10",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-unicode-digit",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-unicode-digit.zj",
+      "error": "invalid integer literal: １２",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.number-signed-bad",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/number-signed-bad.zj",
+      "error": "invalid integer literal: +1x",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.zero-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/zero-arity.zj",
+      "error": "wrong function argument count",
+      "location": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "s1.normal-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/normal-arity.zj",
+      "error": "wrong function argument count",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.duplicate-param",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/duplicate-param.zj",
+      "error": "invalid parameters: duplicate name",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.invalid-param",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/invalid-param.zj",
+      "error": "invalid parameters",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.nested-param",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/nested-param.zj",
+      "error": "invalid parameters",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.empty",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/empty.zj",
+      "error": "empty expression; use [array]",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.empty-body",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/empty-body.zj",
+      "error": "fn requires parameter list and body",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.empty-expression-body",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/empty-expression-body.zj",
+      "error": "empty expression; use [array]",
+      "location": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "s1.fn-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/fn-type.zj",
+      "error": "fn requires parameter list and body",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.if-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/if-arity.zj",
+      "error": "if requires condition and two branches",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.while-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/while-arity.zj",
+      "error": "while requires condition and body",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.let-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/let-type.zj",
+      "error": "binding requires name and value",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.set-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/set-arity.zj",
+      "error": "binding requires name and value",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.reserved",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/reserved.zj",
+      "error": "reserved binding: if",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.reserved-param",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/reserved-param.zj",
+      "error": "invalid parameters",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.body-location",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/body-location.zj",
+      "error": "+: TypeError:",
+      "location": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "s1.undefined-location",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/undefined-location.zj",
+      "error": "undefined name: missing",
+      "location": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "s1.missing-bracket",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/missing-bracket.zj",
+      "error": "missing ]",
+      "location": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "s1.extra-bracket",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/extra-bracket.zj",
+      "error": "unexpected ]",
+      "location": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "s1.bad-escape",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/bad-escape.zj",
+      "error": "invalid string:",
+      "location": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "s1.unterminated-string",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/unterminated-string.zj",
+      "error": "invalid string:",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s1.index-low",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/index-low.zj",
+      "error": "get: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.index-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/index-type.zj",
+      "error": "get: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.key-missing",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/key-missing.zj",
+      "error": "get: KeyError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.key-unhashable",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/key-unhashable.zj",
+      "error": "record: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.pop-empty",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/pop-empty.zj",
+      "error": "pop: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.push-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/push-type.zj",
+      "error": "expected array",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.put-string",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/put-string.zj",
+      "error": "expected array or record",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.len-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/len-type.zj",
+      "error": "expected string, array or record",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.int-bad",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/int-bad.zj",
+      "error": "int: ValueError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.json-bad",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/json-bad.zj",
+      "error": "unjson: JSONDecodeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.json-function",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/json-function.zj",
+      "error": "json: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.json-cycle",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/json-cycle.zj",
+      "error": "json: ValueError:",
+      "location": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "s1.read-missing",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/read-missing.zj",
+      "error": "read: FileNotFoundError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.write-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/write-type.zj",
+      "error": "expected string content",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.ask-eof",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/ask-eof.zj",
+      "error": "ask: EOFError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.ask-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/ask-type.zj",
+      "error": "expected string prompt",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.local-scope",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/local-scope.zj",
+      "error": "undefined name: local",
+      "location": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "s1.recursion",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/recursion.zj",
+      "error": "recursion limit exceeded",
+      "location": null
+    },
+    {
+      "id": "s1.builtin-arity-55",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-55.zj",
+      "error": "+ requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-56",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-56.zj",
+      "error": "- requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-57",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-57.zj",
+      "error": "* requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-58",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-58.zj",
+      "error": "/ requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-59",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-59.zj",
+      "error": "% requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-60",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-60.zj",
+      "error": "= requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-61",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-61.zj",
+      "error": "!= requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-62",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-62.zj",
+      "error": "< requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-63",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-63.zj",
+      "error": "> requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-64",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-64.zj",
+      "error": "<= requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-65",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-65.zj",
+      "error": ">= requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-66",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-66.zj",
+      "error": "not requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-67",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-67.zj",
+      "error": "len requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-68",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-68.zj",
+      "error": "get requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-69",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-69.zj",
+      "error": "put requires 3 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-70",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-70.zj",
+      "error": "push requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-71",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-71.zj",
+      "error": "pop requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-72",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-72.zj",
+      "error": "str requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-73",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-73.zj",
+      "error": "int requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-74",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-74.zj",
+      "error": "ask requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-75",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-75.zj",
+      "error": "assert requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-76",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-76.zj",
+      "error": "read requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-77",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-77.zj",
+      "error": "write requires 2 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-78",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-78.zj",
+      "error": "json requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s1.builtin-arity-79",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase1/builtin-arity-79.zj",
+      "error": "unjson requires 1 arguments; got 0",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "cli.no-args",
+      "category": "cli",
+      "code": 2,
+      "stdout": "",
+      "stdin": "",
+      "error": "usage: python zj.py file.zj",
+      "args": []
+    },
+    {
+      "id": "cli.extra-args",
+      "category": "cli",
+      "code": 2,
+      "stdout": "",
+      "stdin": "",
+      "error": "usage: python zj.py file.zj",
+      "args": [
+        "one.zj",
+        "two.zj"
+      ]
+    },
+    {
+      "id": "cli.missing",
+      "category": "cli",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "error": "ZJ error: missing.zj:1:1: source read:",
+      "args": [
+        "missing.zj"
+      ]
+    },
+    {
+      "id": "cli.invalid-utf8",
+      "category": "cli",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "cli/invalid-utf8.zj",
+      "error": "source read:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "doc.language-1",
+      "category": "document",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "documents/language-1.zj",
+      "document": {
+        "path": "docs/language.md",
+        "block": 1
+      }
+    },
+    {
+      "id": "doc.language-2",
+      "category": "document",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "documents/language-2.zj",
+      "document": {
+        "path": "docs/language.md",
+        "block": 2
+      }
+    },
+    {
+      "id": "doc.language-3",
+      "category": "document",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "documents/language-3.zj",
+      "document": {
+        "path": "docs/language.md",
+        "block": 3
+      }
+    },
+    {
+      "id": "doc.language-4",
+      "category": "document",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "documents/language-4.zj",
+      "document": {
+        "path": "docs/language.md",
+        "block": 4
+      },
+      "files": {
+        "example.json": {
+          "exists": true,
+          "text": "{\"title\": \"任务\", \"done\": false}"
+        }
+      }
+    },
+    {
+      "id": "doc.agents-1",
+      "category": "document",
+      "code": 0,
+      "stdout": "7\n",
+      "stdin": "",
+      "path": "documents/agents-1.zj",
+      "document": {
+        "path": "AGENTS.md",
+        "block": 1
+      }
+    },
+    {
+      "id": "s2.add",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/add.zj"
+    },
+    {
+      "id": "s2.subtract",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/subtract.zj"
+    },
+    {
+      "id": "s2.multiply",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/multiply.zj"
+    },
+    {
+      "id": "s2.divide",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/divide.zj"
+    },
+    {
+      "id": "s2.modulo",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/modulo.zj"
+    },
+    {
+      "id": "s2.equal",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/equal.zj"
+    },
+    {
+      "id": "s2.not-equal",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/not-equal.zj"
+    },
+    {
+      "id": "s2.less",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/less.zj"
+    },
+    {
+      "id": "s2.greater",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/greater.zj"
+    },
+    {
+      "id": "s2.less-equal",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/less-equal.zj"
+    },
+    {
+      "id": "s2.greater-equal",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/greater-equal.zj"
+    },
+    {
+      "id": "s2.not",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/not.zj"
+    },
+    {
+      "id": "s2.array",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/array.zj"
+    },
+    {
+      "id": "s2.record",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/record.zj"
+    },
+    {
+      "id": "s2.get",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get.zj"
+    },
+    {
+      "id": "s2.put",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/put.zj"
+    },
+    {
+      "id": "s2.push",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/push.zj"
+    },
+    {
+      "id": "s2.pop",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/pop.zj"
+    },
+    {
+      "id": "s2.len",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/len.zj"
+    },
+    {
+      "id": "s2.int",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/int.zj"
+    },
+    {
+      "id": "s2.str",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/str.zj"
+    },
+    {
+      "id": "s2.say",
+      "category": "language",
+      "code": 0,
+      "stdout": "\n中文 1 True None\na\nb\n",
+      "stdin": "",
+      "path": "phase2/say.zj"
+    },
+    {
+      "id": "s2.ask",
+      "category": "language",
+      "code": 0,
+      "stdout": "名字：周健\n空：",
+      "stdin": "周健\n\n",
+      "path": "phase2/ask.zj"
+    },
+    {
+      "id": "s2.read",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/read.zj",
+      "fixtures": {
+        "fixture.txt": {
+          "kind": "text",
+          "value": "中文\n第二行\n"
+        },
+        "empty.txt": {
+          "kind": "text",
+          "value": ""
+        }
+      }
+    },
+    {
+      "id": "s2.write",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/write.zj",
+      "fixtures": {
+        "sub": {
+          "kind": "directory",
+          "value": ""
+        }
+      },
+      "files": {
+        "result.txt": {
+          "exists": true,
+          "text": "中🙂\n"
+        },
+        "empty.txt": {
+          "exists": true,
+          "text": ""
+        },
+        "sub/relative.txt": {
+          "exists": true,
+          "text": "relative"
+        }
+      }
+    },
+    {
+      "id": "s2.json",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/json.zj"
+    },
+    {
+      "id": "s2.unjson",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/unjson.zj"
+    },
+    {
+      "id": "s2.assert",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/assert.zj"
+    },
+    {
+      "id": "s2.let",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/let.zj"
+    },
+    {
+      "id": "s2.set",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/set.zj"
+    },
+    {
+      "id": "s2.fn",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/fn.zj"
+    },
+    {
+      "id": "s2.if",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/if.zj"
+    },
+    {
+      "id": "s2.while",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/while.zj"
+    },
+    {
+      "id": "s2.do",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/do.zj"
+    },
+    {
+      "id": "s2.and",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/and.zj"
+    },
+    {
+      "id": "s2.or",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/or.zj"
+    },
+    {
+      "id": "s2.lexical",
+      "category": "language",
+      "code": 0,
+      "stdout": "1 x\n",
+      "stdin": "",
+      "path": "phase2/lexical.zj"
+    },
+    {
+      "id": "s2.empty-source",
+      "category": "language",
+      "code": 0,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/empty-source.zj"
+    },
+    {
+      "id": "s2.add-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/add-type.zj",
+      "error": "+: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.subtract-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/subtract-type.zj",
+      "error": "-: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.multiply-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/multiply-type.zj",
+      "error": "*: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.divide-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/divide-type.zj",
+      "error": "/: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.modulo-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/modulo-type.zj",
+      "error": "%: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.less-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/less-type.zj",
+      "error": "<: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.greater-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/greater-type.zj",
+      "error": ">: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.less-equal-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/less-equal-type.zj",
+      "error": "<=: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.greater-equal-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/greater-equal-type.zj",
+      "error": ">=: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.modulo-zero",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/modulo-zero.zj",
+      "error": "%: ZeroDivisionError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.order-record",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/order-record.zj",
+      "error": "<: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-high",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-high.zj",
+      "error": "get: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-string-high",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-string-high.zj",
+      "error": "get: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-string-empty",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-string-empty.zj",
+      "error": "get: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-type.zj",
+      "error": "expected string, array or record",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-key-array",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-key-array.zj",
+      "error": "get: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.get-key-record",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/get-key-record.zj",
+      "error": "get: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.put-high",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/put-high.zj",
+      "error": "put: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.put-low",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/put-low.zj",
+      "error": "put: IndexError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.put-index-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/put-index-type.zj",
+      "error": "put: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.put-key-array",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/put-key-array.zj",
+      "error": "put: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.record-key-record",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/record-key-record.zj",
+      "error": "record: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.pop-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/pop-type.zj",
+      "error": "expected array",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.int-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/int-type.zj",
+      "error": "int: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.int-infinity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/int-infinity.zj",
+      "error": "int: OverflowError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.int-nan",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/int-nan.zj",
+      "error": "int: ValueError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.json-key-function",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/json-key-function.zj",
+      "error": "json: TypeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.unjson-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/unjson-type.zj",
+      "error": "expected JSON string",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.unjson-trailing",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/unjson-trailing.zj",
+      "error": "unjson: JSONDecodeError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.read-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/read-type.zj",
+      "error": "expected string path",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.write-path-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/write-path-type.zj",
+      "error": "expected string path",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.write-missing-parent",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/write-missing-parent.zj",
+      "error": "write: FileNotFoundError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.set-type",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/set-type.zj",
+      "error": "binding requires name and value",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.set-reserved",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/set-reserved.zj",
+      "error": "reserved binding: if",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.let-arity",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/let-arity.zj",
+      "error": "binding requires name and value",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.fn-too-many",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/fn-too-many.zj",
+      "error": "wrong function argument count",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.computed-keyword",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/computed-keyword.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.if-too-many",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/if-too-many.zj",
+      "error": "if requires condition and two branches",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.do-error",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/do-error.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "s2.and-error",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/and-error.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "s2.or-error",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/or-error.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "s2.number-exponent",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/number-exponent.zj",
+      "error": "invalid integer literal: 1e3",
+      "location": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s2.binding-before-rhs",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/binding-before-rhs.zj",
+      "error": "duplicate binding: x",
+      "location": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "s2.set-before-rhs",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/set-before-rhs.zj",
+      "error": "undefined name: absent",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.head-before-args",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/head-before-args.zj",
+      "error": "value is not callable",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.arity-after-effects",
+      "category": "language",
+      "code": 1,
+      "stdout": "evaluated\n",
+      "stdin": "",
+      "path": "phase2/arity-after-effects.zj",
+      "error": "+ requires 2 arguments; got 1",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.fn-arity-after-effects",
+      "category": "language",
+      "code": 1,
+      "stdout": "evaluated\n",
+      "stdin": "",
+      "path": "phase2/fn-arity-after-effects.zj",
+      "error": "wrong function argument count",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.while-duplicate",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/while-duplicate.zj",
+      "error": "duplicate binding: local",
+      "location": [
+        2,
+        16
+      ]
+    },
+    {
+      "id": "s2.parse-before-execution",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/parse-before-execution.zj",
+      "error": "unexpected ]",
+      "location": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "s2.unicode-location",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/unicode-location.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        11
+      ]
+    },
+    {
+      "id": "s2.tab-location",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/tab-location.zj",
+      "error": "undefined name: missing",
+      "location": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "s2.ask-eof-prompt",
+      "category": "language",
+      "code": 1,
+      "stdout": "输入：",
+      "stdin": "",
+      "path": "phase2/ask-eof-prompt.zj",
+      "error": "ask: EOFError:",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "s2.ask-final-line",
+      "category": "language",
+      "code": 0,
+      "stdout": "末行\n",
+      "stdin": "末行",
+      "path": "phase2/ask-final-line.zj"
+    },
+    {
+      "id": "s2.read-invalid-utf8",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/read-invalid-utf8.zj",
+      "error": "read: UnicodeDecodeError:",
+      "location": [
+        1,
+        1
+      ],
+      "fixtures": {
+        "bad.txt": {
+          "kind": "hex",
+          "value": "ff"
+        }
+      }
+    },
+    {
+      "id": "s2.file-before-error",
+      "category": "language",
+      "code": 1,
+      "stdout": "before\n",
+      "stdin": "",
+      "path": "phase2/file-before-error.zj",
+      "error": "/: ZeroDivisionError:",
+      "location": [
+        3,
+        1
+      ],
+      "files": {
+        "kept.txt": {
+          "exists": true,
+          "text": "已写入"
+        },
+        "absent.txt": {
+          "exists": false
+        }
+      }
+    },
+    {
+      "id": "s2.builtin-too-many",
+      "category": "language",
+      "code": 1,
+      "stdout": "",
+      "stdin": "",
+      "path": "phase2/builtin-too-many.zj",
+      "error": "len requires 1 arguments; got 2",
+      "location": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "cli.bom",
+      "category": "cli",
+      "code": 0,
+      "stdout": "BOM 中文\n",
+      "stdin": "",
+      "path": "cli/bom.zj"
+    }
+  ]
+}

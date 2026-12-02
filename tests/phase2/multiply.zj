@@ -1,0 +1,8 @@
+[assert [= [* -3 2] -6]]
+[assert [= [* 0 9] 0]]
+[assert [= [* false 7] 0]]
+[assert [= [* [unjson "1.5"] 2] 3]]
+[assert [= [* "中" 2] "中中"]]
+[assert [= [* 2 [array 1]] [array 1 1]]]
+[assert [= [* "x" -1] ""]]
+[assert [= [* [array 2] 0] [array]]]

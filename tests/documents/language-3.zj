@@ -1,0 +1,6 @@
+[let make [fn [n] [fn [] [set n [+ n 1]] n]]]
+[let next [make 4]]
+[assert [= [next] 5]]
+[assert [= [next] 6]]
+[let answer [fn [] 42]]
+[assert [= [answer] 42]]

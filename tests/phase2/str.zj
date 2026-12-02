@@ -1,0 +1,7 @@
+[assert [= [str true] "True"]]
+[assert [= [str false] "False"]]
+[assert [= [str nil] "None"]]
+[assert [= [str 0] "0"]]
+[assert [= [str "中"] "中"]]
+[assert [= [str [array 1 2]] "[1, 2]"]]
+[assert [> [len [str [fn [] 1]]] 0]]

@@ -1,0 +1,4 @@
+[assert [= [if true 1 missing] 1]]
+[assert [= [if false missing 2] 2]]
+[assert [= [if [array] missing 3] 3]]
+[assert [= [if 1 [do 1 4] missing] 4]]

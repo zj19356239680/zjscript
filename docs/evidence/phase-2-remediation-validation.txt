@@ -1,0 +1,29 @@
+S2 remediation validation; 2026-12-03 Asia/Shanghai
+COMMAND: python --version
+Python 3.14.4
+EXIT: 0
+COMMAND: python tests/render_coverage.py
+EXIT: 0
+COMMAND: python tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 34, "passed": 34}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\a5c5985ce56642da988c11b592edb57b.json
+PASS
+EXIT: 0
+ARCHIVE: docs/evidence/phase-2-remediation-normal.json (new file, no overwrite)
+COMMAND: python -O tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 34, "passed": 34}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\1782fa13756346fa9d3a69f41466edaf.json
+PASS
+EXIT: 0
+ARCHIVE: docs/evidence/phase-2-remediation-optimized.json (new file, no overwrite)
+COMMAND: git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/development-log.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0
+COMMAND: python -c import sys,json; sys.path.insert(0,"tests"); from selftest import run_selftests; r=run_selftests(); json.dump(r,open("docs/evidence/phase-2-remediation-selftests.json","x",encoding="utf-8"),ensure_ascii=False,indent=2); print("Driver selftests:",sum(x["status"]=="passed" for x in r),"/",len(r)); sys.exit(0 if r and all(x["status"]=="passed" for x in r) else 1)
+Driver selftests: 34 / 34
+EXIT: 0
+COMMAND: git diff --check (after remediation documentation)
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/development-log.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0

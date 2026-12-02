@@ -1,0 +1,13 @@
+# comment with [ ] "
+[let 名字 "#[]"]
+[assert[= 名字 "#[]"]]# no whitespace
+[assert [= +0 -0]]
+[assert [= 0001 1]]
+[assert [= 1_234_567 1234567]]
+[let A 1]
+[let a 2]
+[assert [!= A a]]
+[assert [= [len "\b\f\r\t\n\/\\\""] 8]]
+[assert [= "\u4e2d" "中"]]
+[assert [= "\ud83d\ude42" "🙂"]]
+[say 1"x"]

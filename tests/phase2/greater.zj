@@ -1,0 +1,5 @@
+[assert [> 2 1]]
+[assert [not [> 1 1]]]
+[assert [> "b" "a"]]
+[assert [> [array 2] [array 1]]]
+[assert [> [unjson "1.5"] 1]]

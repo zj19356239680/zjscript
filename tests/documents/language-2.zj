@@ -1,0 +1,6 @@
+[let a [array 1 2]]
+[let item [record "title" "task" "items" a]]
+[put a -1 9]
+[assert [= [get [get item "items"] 1] 9]]
+[put item "done" true]
+[assert [get item "done"]]

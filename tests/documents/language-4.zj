@@ -1,0 +1,3 @@
+[let text [json [record "title" "任务" "done" false]]]
+[write "example.json" text]
+[assert [= [get [unjson [read "example.json"]] "title"] "任务"]]

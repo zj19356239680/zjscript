@@ -10,6 +10,6 @@ python tests/run.py
 python benchmarks/run.py
 ```
 
-当前实现和测试属于第一版，尚未完成全部作业交付物。应用程序、系统介绍 PPT 和完整验收材料仍待完善。
+S1 语言契约与 S2 黑盒测试体系均已审核通过。`python tests/run.py` 同时运行语言/CLI/文档检查和隔离驱动自检；报告写入唯一的新文件，不覆盖历史证据。使用方式见 [测试说明](tests/README.md)，逐项契约对应见 [覆盖矩阵](docs/test-coverage.md)。项目尚未全部交付：应用、后续性能实验、系统介绍 PPT 和最终验收仍待完成。
 
 语法见 docs/language.md，Agent 指南见 AGENTS.md，性能结果见 benchmarks/results.json。

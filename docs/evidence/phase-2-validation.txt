@@ -1,0 +1,23 @@
+Phase 2 validation; user date 2026-12-01, Asia/Shanghai; machine reports record UTC instants.
+COMMAND: python --version
+Python 3.14.4
+EXIT: 0
+COMMAND: python -c "import platform,sys; print(platform.platform()); print(sys.executable)"
+Windows-11-10.0.26200-SP0
+C:\Users\zhoujian\.local\bin\python.exe
+EXIT: 0
+COMMAND: python tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 20, "passed": 20}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\b6c55f5d6e014942b2176c139794a212.json
+PASS
+EXIT: 0
+ARCHIVED (copy without overwrite): docs/evidence/phase-2-normal.json
+COMMAND: python -O tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 20, "passed": 20}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\32da3d6e277540b5a01aa270d4f532ef.json
+PASS
+EXIT: 0
+ARCHIVED (copy without overwrite): docs/evidence/phase-2-optimized.json
+COMMAND: git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0

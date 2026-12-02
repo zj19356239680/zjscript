@@ -1,0 +1,6 @@
+[assert [= [% 7 2] 1]]
+[assert [= [% -7 2] 1]]
+[assert [= [% 7 -2] -1]]
+[assert [= [% true true] 0]]
+[assert [= [% [unjson "7.5"] 2] [unjson "1.5"]]]
+[assert [= [% "%s!" "中"] "中!"]]

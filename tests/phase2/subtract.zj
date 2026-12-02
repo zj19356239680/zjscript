@@ -1,0 +1,4 @@
+[assert [= [- 5 2] 3]]
+[assert [= [- 0 2] -2]]
+[assert [= [- true false] 1]]
+[assert [= [- [unjson "1.5"] 2] [unjson "-0.5"]]]

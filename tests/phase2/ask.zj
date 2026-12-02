@@ -1,0 +1,4 @@
+[let name [ask "名字："]]
+[assert [= name "周健"]]
+[say name]
+[assert [= [ask "空："] ""]]

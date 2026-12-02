@@ -1,0 +1,5 @@
+[assert [= [do] nil]]
+[assert [= [do 1 2 3] 3]]
+[let x 0]
+[assert [= [do [set x 1] [set x [+ x 1]] x] 2]]
+[assert [= x 2]]
