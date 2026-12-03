@@ -276,7 +276,7 @@ def main():
               'platform': platform.platform(), 'python': sys.version, 'executable': sys.executable,
               'optimize': sys.flags.optimize, 'suite': str(args.suite.resolve()),
               'interpreter_sha256': hashlib.sha256((ROOT / 'zj.py').read_bytes()).hexdigest(),
-              'cases': [], 'selftests': [], 'configuration_error': None}
+              'cases': [], 'selftests': [], 'applications': [], 'application_selftests': [], 'configuration_error': None}
     report['driver_sha256'] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     report['selftest_sha256'] = hashlib.sha256((ROOT / 'tests/selftest.py').read_bytes()).hexdigest()
     code = 1
@@ -290,13 +290,26 @@ def main():
             report['cases'].append(result)
             if result['status'] != 'passed':
                 print(f'{result["status"].upper()} {case["id"]}: ' + '; '.join(result['issues']))
+        if args.suite.resolve() == DEFAULT_SUITE:
+            from application import run_applications, run_app_selftests, AppConfigError
+            try:
+                report['applications'] = run_applications()
+                for name in ('apps/task_manager.zj', 'tests/application.py', 'tests/application-cases.json'):
+                    report.setdefault('application_hashes', {})[name] = hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
+                if not args.no_selftest:
+                    report['application_selftests'] = run_app_selftests()
+                    for result in report['application_selftests']:
+                        if result['status'] != 'passed':
+                            print('APPLICATION SELFTEST FAILED ' + result['id'])
+            except AppConfigError as error:
+                raise ConfigError(str(error)) from None
         if not args.no_selftest:
             from selftest import run_selftests
             report['selftests'] = run_selftests()
             for result in report['selftests']:
                 if result['status'] != 'passed':
                     print('SELFTEST FAILED ' + result['id'] + ': ' + result.get('detail', ''))
-        code = 0 if all(r['status'] == 'passed' for r in report['cases'] + report['selftests']) else 1
+        code = 0 if all(r['status'] == 'passed' for r in report['cases'] + report['selftests'] + report['applications'] + report['application_selftests']) else 1
     except ConfigError as error:
         report['configuration_error'] = str(error)
         print('CONFIG ERROR: ' + str(error), file=sys.stderr)
@@ -307,6 +320,8 @@ def main():
                                    'passed': sum(r['category'] == kind and r['status'] == 'passed' for r in report['cases'])}
                              for kind in ('language', 'cli', 'document')}
         report['summary']['selftests'] = {'total': len(report['selftests']), 'passed': sum(r['status'] == 'passed' for r in report['selftests'])}
+        for kind in ('applications', 'application_selftests'):
+            report['summary'][kind] = {'total': len(report[kind]), 'passed': sum(r['status'] == 'passed' for r in report[kind])}
         report['finished_utc'] = datetime.datetime.now(datetime.timezone.utc).isoformat()
         with stream:
             json.dump(report, stream, ensure_ascii=False, indent=2)

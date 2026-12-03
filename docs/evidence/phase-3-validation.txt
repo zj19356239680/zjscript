@@ -1,0 +1,44 @@
+S3 validation; 2026-12-03 Asia/Shanghai
+COMMAND: python --version
+Python 3.14.4
+EXIT: 0
+COMMAND: python tests/application.py --demo --report docs/evidence/phase-3-demo.json
+Applications: 1 / 1
+Report: docs\evidence\phase-3-demo.json
+EXIT: 0
+COMMAND: python tests/application.py --report docs/evidence/phase-3-applications.json
+Applications: 34 / 34
+Report: docs\evidence\phase-3-applications.json
+EXIT: 0
+COMMAND: python tools/count_zj.py
+{
+  "path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj",
+  "physical": 308,
+  "blank": 8,
+  "comment_only": 9,
+  "bracket_only": 0,
+  "effective": 291,
+  "nonblank_noncomment": 291
+}
+EXIT: 0
+COMMAND: python tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 34, "passed": 34}, "applications": {"total": 34, "passed": 34}, "application_selftests": {"total": 2, "passed": 2}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\3db1408c701844f48077f620876fc080.json
+PASS
+EXIT: 0
+ARCHIVE: docs/evidence/phase-3-normal.json (copy, no overwrite)
+COMMAND: python -O tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 34, "passed": 34}, "applications": {"total": 34, "passed": 34}, "application_selftests": {"total": 2, "passed": 2}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\b4bcfddfd68147f38a8d92c3f3c3a8c1.json
+PASS
+EXIT: 0
+ARCHIVE: docs/evidence/phase-3-optimized.json (copy, no overwrite)
+COMMAND: git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/README.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0
+COMMAND: git diff --check (after S3 report and log)
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/development-log.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/README.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0

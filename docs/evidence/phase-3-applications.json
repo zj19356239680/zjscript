@@ -1,0 +1,947 @@
+{
+  "started_utc": "2026-12-02T18:48:49.356688+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+  "optimize": 0,
+  "app_sha256": "42ca094fb10d546cbd43d577b849c1f6a42481fd9546cab87a27b270defc3545",
+  "manifest_sha256": "454741557632e887c75cd052cedce13f981bda68a9919b3a2393b32750e04631",
+  "applications": [
+    {
+      "id": "demo-crud-restart",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\nh\n1\n学习 ZJ\n阅读规范\n高\n1\n购买材料\n清单\n低\n2\n3\n1\n4\n1\n1\n学习 ZJ v2\n4\n1\n2\n含\"引号\"与\\路径🙂\n4\n1\n3\n中\n4\n1\n4\n进行中\n4\n1\n4\n完成\n6\nZJ\n7\n完成\n中\n8\n5\n2\nno\n5\n2\nDELETE\n1\n第三项\n\n高\n2\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：帮助：ID 稳定且不复用；新建会话不读取也不自动覆盖旧文件。\n标题最多200字符且不能全为空格/制表/换行；说明最多2000字符，可空。\n字段输入 /cancel 取消当前操作；修改一次一个字段，确认输入后立即生效。\n搜索为标题或说明的区分大小写子串；筛选为状态与优先级的交集。\n保存必须输入 SAVE；删除必须输入 DELETE；未保存退出须输入 DISCARD。\n加载仅在启动时选择 L；文件不存在、JSON/结构错误将诊断退出1，不写文件。\nEOF 将诊断退出1，不自动保存；保存失败不可应用内恢复，且不保证文件完整性。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 2\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：列表： 2 项\n任务 1 \"学习 ZJ\" 优先级 高 状态 待办\n任务 2 \"购买材料\" 优先级 低 状态 待办\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ\" 优先级 高 状态 待办\n说明： \"阅读规范\"\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ\" 优先级 高 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：新标题：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 高 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：新说明（可空）：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 高 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：新优先级（高/中/低）：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 中 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：新状态（待办/进行中/完成）：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 中 状态 进行中\n修改：1标题 2说明 3优先级 4状态 0返回：新状态（待办/进行中/完成）：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成\n搜索匹配： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成\n筛选匹配： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：统计总数： 2\n状态：待办 1 进行中 0 完成 1\n优先级：高 0 中 1 低 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 2 \"购买材料\" 优先级 低 状态 待办\n删除不可撤销；输入 DELETE 确认，其他输入取消：已取消删除。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 2 \"购买材料\" 优先级 低 状态 待办\n删除不可撤销；输入 DELETE 确认，其他输入取消：已删除任务： 2\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 3\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：列表： 2 项\n任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成\n任务 3 \"第三项\" 优先级 高 状态 待办\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 2 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20342c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022e5ada6e4b9a0205a4a207632222c20226465736372697074696f6e223a2022e590ab5c22e5bc95e58fb75c22e4b88e5c5ce8b7afe5be84f09f9982222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5ae8ce68890227d2c207b226964223a20332c20227469746c65223a2022e7acace4b889e9a1b9222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": null,
+          "after_sha256": "2e1f9e4419264b1ac2beca509647b50d9662b7a2c9dbc32127358b2d94a77234",
+          "status": "passed"
+        },
+        {
+          "step": 2,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n2\n3\n1\n8\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 2 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：列表： 2 项\n任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成\n任务 3 \"第三项\" 优先级 高 状态 待办\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成\n说明： \"含\\\"引号\\\"与\\\\路径🙂\"\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：统计总数： 2\n状态：待办 1 进行中 0 完成 1\n优先级：高 1 中 1 低 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20342c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022e5ada6e4b9a0205a4a207632222c20226465736372697074696f6e223a2022e590ab5c22e5bc95e58fb75c22e4b88e5c5ce8b7afe5be84f09f9982222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5ae8ce68890227d2c207b226964223a20332c20227469746c65223a2022e7acace4b889e9a1b9222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "2e1f9e4419264b1ac2beca509647b50d9662b7a2c9dbc32127358b2d94a77234",
+          "after_sha256": "2e1f9e4419264b1ac2beca509647b50d9662b7a2c9dbc32127358b2d94a77234",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-2jg1m8m2",
+      "cleaned": true
+    },
+    {
+      "id": "empty-and-no-match",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n2\n6\n没有\n7\n全部\n全部\n8\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：列表： 0 项\n暂无任务。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：搜索匹配： 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：筛选匹配： 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：统计总数： 0\n状态：待办 0 进行中 0 完成 0\n优先级：高 0 中 0 低 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": null,
+          "before_sha256": null,
+          "after_sha256": null,
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-q3k96ii_",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-input-retry",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "bad\nN\nunknown\n3\nabc\n0\n-2\n1.5\n9999999999999999999999999999999999999999\n999\n1\n\n \t\nT\nD\nurgent\n高\n4\n1\n9\n4\nbad\n完成\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：输入无效，请使用显示的选项，或 /cancel 返回。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：菜单选项无效，请重试。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：编号无效：请输入1至999999999的十进制整数。\n任务 ID（/cancel 返回）：编号无效：请输入1至999999999的十进制整数。\n任务 ID（/cancel 返回）：编号无效：请输入1至999999999的十进制整数。\n任务 ID（/cancel 返回）：编号无效：请输入1至999999999的十进制整数。\n任务 ID（/cancel 返回）：编号无效：请输入1至999999999的十进制整数。\n任务 ID（/cancel 返回）：任务不存在： 999\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：输入无效：标题不能全为空白，内容不能超过长度上限。\n标题（1至200字符，/cancel 取消）：输入无效：标题不能全为空白，内容不能超过长度上限。\n标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：输入无效，请使用显示的选项，或 /cancel 返回。\n优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"T\" 优先级 高 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：输入无效，请使用显示的选项，或 /cancel 返回。\n修改：1标题 2说明 3优先级 4状态 0返回：新状态（待办/进行中/完成）：输入无效，请使用显示的选项，或 /cancel 返回。\n新状态（待办/进行中/完成）：已修改任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a202254222c20226465736372697074696f6e223a202244222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e5ae8ce68890227d5d7d",
+          "before_sha256": null,
+          "after_sha256": "b3f4ce5c2e2b5f792d5b9167a52079a749057099dd41bb9075fd30e90f90c580",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-58kx0fdn",
+      "cleaned": true
+    },
+    {
+      "id": "cancel-and-return",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n1\n/cancel\n1\nT\n/cancel\n1\nT\nD\n/cancel\n1\n原始\n\n中\n4\n1\n0\n4\n1\n1\n/cancel\n4\n/cancel\n5\n1\n/cancel\n6\n/cancel\n7\n/cancel\n7\n全部\n/cancel\n9\nno\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：已取消新增。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：已取消新增。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已取消新增。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"原始\" 优先级 中 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：已取消修改。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"原始\" 优先级 中 状态 待办\n修改：1标题 2说明 3优先级 4状态 0返回：新标题：已取消修改。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：已取消。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"原始\" 优先级 中 状态 待办\n删除不可撤销；输入 DELETE 确认，其他输入取消：已取消删除。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：已取消搜索。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：已取消筛选。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：已取消筛选。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已取消保存。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022e58e9fe5a78b222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": null,
+          "after_sha256": "894049a3371828437ca0c0de77cbec63d002b2f3049799f5658242d4462e336b",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-09kzgbb5",
+      "cleaned": true
+    },
+    {
+      "id": "unsaved-exit-return-discard",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n1\n内存\n\n中\n0\nno\n2\n0\nDISCARD\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：有未保存修改。输入 DISCARD 放弃并退出，其他输入返回菜单：已返回菜单，修改仍在内存中。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：列表： 1 项\n任务 1 \"内存\" 优先级 中 状态 待办\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：有未保存修改。输入 DISCARD 放弃并退出，其他输入返回菜单：已退出。\n",
+          "stderr": "",
+          "data_hex": null,
+          "before_sha256": null,
+          "after_sha256": null,
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-vavxudzy",
+      "cleaned": true
+    },
+    {
+      "id": "new-does-not-overwrite",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n9\nno\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已取消保存。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c20227461736b73223a205b7b226964223a20342c20227469746c65223a2022e58e9fe69687e4bbb6222c20226465736372697074696f6e223a2022e4bf9de79599222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "after_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-_zwuaas2",
+      "cleaned": true
+    },
+    {
+      "id": "explicit-empty-overwrite",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 0 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20312c20227461736b73223a205b5d7d",
+          "before_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "after_sha256": "a5def54acc33fe37753168eee5720bc932e8a2af514cfee3fa85651dc8f10a57",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-gbfg1awx",
+      "cleaned": true
+    },
+    {
+      "id": "delete-id-not-reused-after-reload",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n5\n4\nDELETE\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 4 \"原文件\" 优先级 低 状态 待办\n删除不可撤销；输入 DELETE 确认，其他输入取消：已删除任务： 4\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 0 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c20227461736b73223a205b5d7d",
+          "before_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "after_sha256": "d42c61b9bb0751f31dd676cf10c3f40009c72eaee8108ac5611318d50acd0d11",
+          "status": "passed"
+        },
+        {
+          "step": 2,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n1\n新任务\n\n中\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 0 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 5\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20362c20227461736b73223a205b7b226964223a20352c20227469746c65223a2022e696b0e4bbbbe58aa1222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "d42c61b9bb0751f31dd676cf10c3f40009c72eaee8108ac5611318d50acd0d11",
+          "after_sha256": "8324ca35f4838badfb9b430729dde3dcefc99c280d3b41eb77a339e130612e4c",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-9tfuifr4",
+      "cleaned": true
+    },
+    {
+      "id": "special-characters-roundtrip",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n3\n1\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"中文 \\\"引号\\\" \\\\路径🙂\" 优先级 高 状态 进行中\n说明： \"第一行\\n第二行\\t#[]\"\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022e4b8ade69687205c22e5bc95e58fb75c22205c5ce8b7afe5be84f09f9982222c20226465736372697074696f6e223a2022e7acace4b880e8a18c5c6ee7acace4ba8ce8a18c5c74235b5d222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e8bf9be8a18ce4b8ad227d5d7d",
+          "before_sha256": "5677234aa810bb931fc9b951cffc5562eded5e2ee598ee4feeff353173ae523d",
+          "after_sha256": "99dfde0f3c546ac8da70130a75fe969d109fc63fbedaa90207642829910c6ae3",
+          "status": "passed"
+        },
+        {
+          "step": 2,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n3\n1\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 1 \"中文 \\\"引号\\\" \\\\路径🙂\" 优先级 高 状态 进行中\n说明： \"第一行\\n第二行\\t#[]\"\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022e4b8ade69687205c22e5bc95e58fb75c22205c5ce8b7afe5be84f09f9982222c20226465736372697074696f6e223a2022e7acace4b880e8a18c5c6ee7acace4ba8ce8a18c5c74235b5d222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e8bf9be8a18ce4b8ad227d5d7d",
+          "before_sha256": "99dfde0f3c546ac8da70130a75fe969d109fc63fbedaa90207642829910c6ae3",
+          "after_sha256": "99dfde0f3c546ac8da70130a75fe969d109fc63fbedaa90207642829910c6ae3",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-h4fz8ghz",
+      "cleaned": true
+    },
+    {
+      "id": "search-filter-statistics",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n6\nAlpha\n6\nalpha\n6\nneedle\n6\nNO\n7\n全部\n高\n7\n完成\n高\n7\n进行中\n全部\n8\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 3 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：任务 1 \"Alpha\" 优先级 高 状态 待办\n搜索匹配： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：任务 2 \"alpha\" 优先级 中 状态 完成\n搜索匹配： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：任务 1 \"Alpha\" 优先级 高 状态 待办\n任务 3 \"Beta\" 优先级 高 状态 进行中\n搜索匹配： 2\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：搜索标题或说明（区分大小写；非空；/cancel 返回）：搜索匹配： 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：任务 1 \"Alpha\" 优先级 高 状态 待办\n任务 3 \"Beta\" 优先级 高 状态 进行中\n筛选匹配： 2\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：筛选匹配： 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：筛选状态（全部/待办/进行中/完成）：筛选优先级（全部/高/中/低）：任务 3 \"Beta\" 优先级 高 状态 进行中\n筛选匹配： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：统计总数： 3\n状态：待办 1 进行中 1 完成 1\n优先级：高 2 中 1 低 0\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20342c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022416c706861222c20226465736372697074696f6e223a20226e6565646c65222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e5be85e58a9e227d2c207b226964223a20322c20227469746c65223a2022616c706861222c20226465736372697074696f6e223a2022e585b6e4bb96222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5ae8ce68890227d2c207b226964223a20332c20227469746c65223a202242657461222c20226465736372697074696f6e223a20226e6565646c65222c20227072696f72697479223a2022e9ab98222c2022737461747573223a2022e8bf9be8a18ce4b8ad227d5d7d",
+          "before_sha256": "0150e927a4b68bf9884741313b51f54c66676bd56c7e5aaedf8b7f9658ab33f2",
+          "after_sha256": "0150e927a4b68bf9884741313b51f54c66676bd56c7e5aaedf8b7f9658ab33f2",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-bqw02vbf",
+      "cleaned": true
+    },
+    {
+      "id": "length-boundaries",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n1\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\nyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\n低\n9\nSAVE\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：输入无效：标题不能全为空白，内容不能超过长度上限。\n标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：输入无效：标题不能全为空白，内容不能超过长度上限。\n说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：已保存： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a20227878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878787878222c20226465736372697074696f6e223a20227979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979797979222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": null,
+          "after_sha256": "8eebadc8f2d131a14ed00dbffa7e1aabd072e777d9376f1285bdca4f0f16ee03",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-pb7p4zmo",
+      "cleaned": true
+    },
+    {
+      "id": "missing-file",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:287:42: read: FileNotFoundError: [Errno 2] No such file or directory: 'tasks.json'\n",
+          "data_hex": null,
+          "before_sha256": null,
+          "after_sha256": null,
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-6xwhrewg",
+      "cleaned": true
+    },
+    {
+      "id": "corrupt-json",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:287:34: unjson: JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n",
+          "data_hex": "7b62726f6b656e",
+          "before_sha256": "be302461cda285db3ed2d45fb767b23e08ca8808b35a638009937df22b332d73",
+          "after_sha256": "be302461cda285db3ed2d45fb767b23e08ca8808b35a638009937df22b332d73",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-n723jgge",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-utf8",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:287:42: read: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte\n",
+          "data_hex": "ff",
+          "before_sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+          "after_sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-oiuycl_h",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-root-array",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 根必须是对象\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "5b5d",
+          "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-fxazhyfi",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-wrong-version",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 不支持的数据版本\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a202277726f6e67222c20226e6578745f6964223a20352c20227461736b73223a205b7b226964223a20342c20227469746c65223a2022e58e9fe69687e4bbb6222c20226465736372697074696f6e223a2022e4bf9de79599222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "ba41be7d36a0ed5fd58cf7b933cb8e9ea55fe682b038a3f0d3bae6055d9582a9",
+          "after_sha256": "ba41be7d36a0ed5fd58cf7b933cb8e9ea55fe682b038a3f0d3bae6055d9582a9",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-ved4rprs",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-tasks-not-array",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： tasks 必须是数组\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c20227461736b73223a207b7d7d",
+          "before_sha256": "65b176661930fa481fe0c0611c20f6bc1fcd809779c4dea3a7151aa559085516",
+          "after_sha256": "65b176661930fa481fe0c0611c20f6bc1fcd809779c4dea3a7151aa559085516",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-4hjr_hdz",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-duplicate-id",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 存在重复 ID\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d2c207b226964223a20312c20227469746c65223a202262222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "83faa2291a26f02824487e3b8a6c65564618df41be54f17ba3ab38c9a6afb5be",
+          "after_sha256": "83faa2291a26f02824487e3b8a6c65564618df41be54f17ba3ab38c9a6afb5be",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-mf4qkgme",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-next-id-collision",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： ID 必须为正且小于 next_id\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20312c20227461736b73223a205b7b226964223a20312c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "27560c221596622220e2fabcfa0a8f018d750d4c52179f72850114d6bd9e8983",
+          "after_sha256": "27560c221596622220e2fabcfa0a8f018d750d4c52179f72850114d6bd9e8983",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-dl8n1ia4",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-boolean-id",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 任务 ID 必须为正整数\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20747275652c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "2633666540ae62d7bbc6cd97519ef4dc1f2a29816e628e38a8136735513aea73",
+          "after_sha256": "2633666540ae62d7bbc6cd97519ef4dc1f2a29816e628e38a8136735513aea73",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-miihk9ub",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-float-id",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 任务 ID 必须为正整数\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312e302c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "e710594b553284e6bbe71e9e00268296af65109994356da6ef8e172a5e572489",
+          "after_sha256": "e710594b553284e6bbe71e9e00268296af65109994356da6ef8e172a5e572489",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-rky02jvt",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-blank-title",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 标题须含非空白字符且不超过200字符\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a2022205c74222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "1123a3c495ca801480e17e0f8aa98b7f4d0d30d5ff5cb0586625898a7ffb4df4",
+          "after_sha256": "1123a3c495ca801480e17e0f8aa98b7f4d0d30d5ff5cb0586625898a7ffb4df4",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-8jq1fzx6",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-wrong-title-type",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 标题必须是字符串\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a205b5d2c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "1c2fd022dd56ceba78c542c944aae49febe586ed8ff1ce0683216ba509a1dcac",
+          "after_sha256": "1c2fd022dd56ceba78c542c944aae49febe586ed8ff1ce0683216ba509a1dcac",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-k5onopct",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-wrong-priority",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 优先级必须为高、中、低\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022757267656e74222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "a51b6580342de40f011529c14cf97ba654ede390816cdc9a42d0faa8b2a44979",
+          "after_sha256": "a51b6580342de40f011529c14cf97ba654ede390816cdc9a42d0faa8b2a44979",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-7_9suw20",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-wrong-status",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： 状态必须为待办、进行中、完成\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20322c20227461736b73223a205b7b226964223a20312c20227469746c65223a202261222c20226465736372697074696f6e223a2022222c20227072696f72697479223a2022e4b8ad222c2022737461747573223a2022626164227d5d7d",
+          "before_sha256": "895618da703ceca9350a9fc24ace7d734479fc6066f3a21148e45de80c32ff49",
+          "after_sha256": "895618da703ceca9350a9fc24ace7d734479fc6066f3a21148e45de80c32ff49",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-2faqri1k",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-boolean-next-id",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： next_id 必须为正整数\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20747275652c20227461736b73223a205b5d7d",
+          "before_sha256": "878a7c9cf80909d3e45370debbe9630501e58cee6dddf79ee48d3f58a2f2d2ea",
+          "after_sha256": "878a7c9cf80909d3e45370debbe9630501e58cee6dddf79ee48d3f58a2f2d2ea",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-vg4er69r",
+      "cleaned": true
+    },
+    {
+      "id": "invalid-data-negative-next-id",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n数据错误： next_id 必须为正整数\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:40:48: assertion failed\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a202d312c20227461736b73223a205b5d7d",
+          "before_sha256": "2999ce7d30106a1a46d69fa3544f3034ac67326e6d2824627c97fe2a5458e825",
+          "after_sha256": "2999ce7d30106a1a46d69fa3544f3034ac67326e6d2824627c97fe2a5458e825",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-94oftrsc",
+      "cleaned": true
+    },
+    {
+      "id": "missing-field",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:50:24: get: KeyError: 'tasks'\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c2022756e6578706563746564223a205b7b226964223a20342c20227469746c65223a2022e58e9fe69687e4bbb6222c20226465736372697074696f6e223a2022e4bf9de79599222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "539b4de8c1a507fe709608ce218199fe65390e79efa28ae744f61a3d909e218f",
+          "after_sha256": "539b4de8c1a507fe709608ce218199fe65390e79efa28ae744f61a3d909e218f",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-_x40m7xo",
+      "cleaned": true
+    },
+    {
+      "id": "save-failure",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n9\nSAVE\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：保存目标： tasks.json ；将覆盖同名文件（包括空任务集），不保证原子保存。\n输入 SAVE 确认覆盖，其他输入取消：",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:259:7: write: PermissionError: [Errno 13] Permission denied: 'tasks.json'\n",
+          "data_hex": "directory",
+          "before_sha256": "directory",
+          "after_sha256": "directory",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-zua3joeg",
+      "cleaned": true
+    },
+    {
+      "id": "eof-start",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:92:16: ask: EOFError: EOF when reading a line\n",
+          "data_hex": null,
+          "before_sha256": null,
+          "after_sha256": null,
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-dyinnvrz",
+      "cleaned": true
+    },
+    {
+      "id": "eof-dirty-preserves-file",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "N\n1\n内存\n\n中\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：新建会话：尚未写入文件。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：标题（1至200字符，/cancel 取消）：说明（可空，最多2000字符）：优先级（高/中/低）：已新增任务： 1\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:295:16: ask: EOFError: EOF when reading a line\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c20227461736b73223a205b7b226964223a20342c20227469746c65223a2022e58e9fe69687e4bbb6222c20226465736372697074696f6e223a2022e4bf9de79599222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "after_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-wbfb8l_b",
+      "cleaned": true
+    },
+    {
+      "id": "eof-delete-confirmation",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n5\n4\n",
+          "issues": [],
+          "returncode": 1,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 1 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：任务 ID（/cancel 返回）：任务 4 \"原文件\" 优先级 低 状态 待办\n删除不可撤销；输入 DELETE 确认，其他输入取消：",
+          "stderr": "ZJ error: C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj:178:19: ask: EOFError: EOF when reading a line\n",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20352c20227461736b73223a205b7b226964223a20342c20227469746c65223a2022e58e9fe69687e4bbb6222c20226465736372697074696f6e223a2022e4bf9de79599222c20227072696f72697479223a2022e4bd8e222c2022737461747573223a2022e5be85e58a9e227d5d7d",
+          "before_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "after_sha256": "bbfeae596ef47800ad58cd7a6f1553ccd15083bb60df18953f37adc619d62718",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-tei1u3hh",
+      "cleaned": true
+    },
+    {
+      "id": "id-exhausted",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "L\n1\n0\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：正在只读加载并校验；缺字段、损坏 JSON 或结构错误将诊断退出，不覆盖原文件。\n已加载： 0 项\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：ID 已用尽，无法新增。\n菜单：1新增 2列表 3详情 4修改 5删除 6搜索 7筛选 8统计 9保存 h帮助 0退出\n选择：已退出。\n",
+          "stderr": "",
+          "data_hex": "7b22666f726d6174223a20227a6a2d7461736b732d7631222c20226e6578745f6964223a20313030303030303030302c20227461736b73223a205b5d7d",
+          "before_sha256": "ba0545cdf9045c025151e9c3e0ff06a8d48c2200c3eed41562f3d27f3d6ae5ab",
+          "after_sha256": "ba0545cdf9045c025151e9c3e0ff06a8d48c2200c3eed41562f3d27f3d6ae5ab",
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-3gn9snhy",
+      "cleaned": true
+    },
+    {
+      "id": "startup-cancel",
+      "status": "passed",
+      "steps": [
+        {
+          "step": 1,
+          "command": [
+            "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+            "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\apps\\task_manager.zj"
+          ],
+          "stdin": "/cancel\n",
+          "issues": [],
+          "returncode": 0,
+          "stdout": "ZJ 任务管理器 v1\n数据文件：tasks.json（相对启动目录）。文件/数据错误或 EOF 将退出1，不自动保存。\nN新建会话 L加载已有文件 Q退出：已退出。\n",
+          "stderr": "",
+          "data_hex": null,
+          "before_sha256": null,
+          "after_sha256": null,
+          "status": "passed"
+        }
+      ],
+      "issues": [],
+      "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-app-aj7s7jz1",
+      "cleaned": true
+    }
+  ],
+  "configuration_error": null,
+  "exit_code": 0
+}

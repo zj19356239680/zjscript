@@ -69,3 +69,14 @@ python -O tests/run.py
 ## 限制
 
 完整表示公开契约逐项可追溯，不表示穷尽所有输入。当前仅实测 Windows 11 / Python 3.14.4；其他版本和平台未验证。极深解析、整数转换位数阈值、内存/磁盘耗尽、平台 ACL 与真实交互终端等限制见覆盖矩阵。无应用、性能重测或 PPT 完成声明。
+
+## S3 应用测试接入
+
+默认 `python tests/run.py` 还调用 tests/application.py 的真实 CLI 工作流。原 S2 的发现、清单、覆盖及34项自检保持原样；自检用自定义 `--suite` 的隔离子驱动不启动应用测试。默认清单即使使用 `--no-selftest` 仍执行应用场景，只跳过两类驱动自检。
+
+- `tests/application-cases.json`：34个应用工作流，固定执行 apps/task_manager.zj；没有往 tests 内新增未登记的 .zj。每场景独立临时目录，多进程步骤共享同一目录。
+- `python tests/application.py`：独立运行全部应用场景；`--demo` 运行完整演示与重启加载场景。报告排他新建，默认写系统临时目录。
+- 每步骤核对退出码、按顺序出现的关键输出、成功时空 stderr、失败时原因/源码位置/无 traceback；解析保存 JSON 与独立预期做完整且区分类型的比较；错误加载比较原文件字节不变。报告保留输入、输出、前后哈希、保存文件十六进制和清理状态。
+- `--inject output` / `--inject data` 只修改内存中的测试预期，分别故意使输出核对/保存JSON核对失败，CLI必须返回1；统一入口的两个应用驱动自检调用这些真实子进程，验证首场景失败及后续场景继续，工作区真实清单不修改。
+- 应用报告新增 `applications` / `application_selftests`，独立统计为34和2；原 `language/cli/document/selftests` 为186/5/5/34，不把子驱动故障运行重复计数。新报告另有应用及清单/驱动指纹。
+- 详见 apps/README.md。应用文件错误及 EOF 的退出1是明确的应用边界，不描述为应用内恢复；语义规范没有扩展。

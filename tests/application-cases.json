@@ -1,0 +1,797 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "demo-crud-restart",
+      "steps": [
+        {
+          "stdin": "N\nh\n1\n学习 ZJ\n阅读规范\n高\n1\n购买材料\n清单\n低\n2\n3\n1\n4\n1\n1\n学习 ZJ v2\n4\n1\n2\n含\"引号\"与\\路径🙂\n4\n1\n3\n中\n4\n1\n4\n进行中\n4\n1\n4\n完成\n6\nZJ\n7\n完成\n中\n8\n5\n2\nno\n5\n2\nDELETE\n1\n第三项\n\n高\n2\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "帮助：ID 稳定且不复用",
+            "已新增任务： 1",
+            "已新增任务： 2",
+            "列表： 2 项",
+            "说明： \"阅读规范\"",
+            "已修改任务： 1",
+            "已修改任务： 1",
+            "已修改任务： 1",
+            "已修改任务： 1",
+            "已修改任务： 1",
+            "搜索匹配： 1",
+            "筛选匹配： 1",
+            "统计总数： 2",
+            "状态：待办 1 进行中 0 完成 1",
+            "优先级：高 0 中 1 低 1",
+            "已取消删除。",
+            "已删除任务： 2",
+            "已新增任务： 3",
+            "任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成",
+            "任务 3 \"第三项\" 优先级 高 状态 待办",
+            "已保存： 2 项",
+            "已退出。"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 4,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "学习 ZJ v2",
+                "description": "含\"引号\"与\\路径🙂",
+                "priority": "中",
+                "status": "完成"
+              },
+              {
+                "id": 3,
+                "title": "第三项",
+                "description": "",
+                "priority": "高",
+                "status": "待办"
+              }
+            ]
+          }
+        },
+        {
+          "stdin": "L\n2\n3\n1\n8\n0\n",
+          "code": 0,
+          "contains": [
+            "已加载： 2 项",
+            "任务 1 \"学习 ZJ v2\" 优先级 中 状态 完成",
+            "任务 3 \"第三项\" 优先级 高 状态 待办",
+            "说明： \"含\\\"引号\\\"与\\\\路径🙂\"",
+            "统计总数： 2",
+            "状态：待办 1 进行中 0 完成 1",
+            "优先级：高 1 中 1 低 0",
+            "已退出。"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 4,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "学习 ZJ v2",
+                "description": "含\"引号\"与\\路径🙂",
+                "priority": "中",
+                "status": "完成"
+              },
+              {
+                "id": 3,
+                "title": "第三项",
+                "description": "",
+                "priority": "高",
+                "status": "待办"
+              }
+            ]
+          },
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": "empty-and-no-match",
+      "steps": [
+        {
+          "stdin": "N\n2\n6\n没有\n7\n全部\n全部\n8\n0\n",
+          "code": 0,
+          "contains": [
+            "列表： 0 项",
+            "暂无任务。",
+            "搜索匹配： 0",
+            "筛选匹配： 0",
+            "统计总数： 0",
+            "状态：待办 0 进行中 0 完成 0",
+            "优先级：高 0 中 0 低 0"
+          ],
+          "absent": true
+        }
+      ]
+    },
+    {
+      "id": "invalid-input-retry",
+      "steps": [
+        {
+          "stdin": "bad\nN\nunknown\n3\nabc\n0\n-2\n1.5\n9999999999999999999999999999999999999999\n999\n1\n\n \t\nT\nD\nurgent\n高\n4\n1\n9\n4\nbad\n完成\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "输入无效",
+            "菜单选项无效",
+            "编号无效",
+            "编号无效",
+            "编号无效",
+            "编号无效",
+            "编号无效",
+            "任务不存在： 999",
+            "输入无效",
+            "输入无效",
+            "输入无效",
+            "已新增任务： 1",
+            "输入无效",
+            "输入无效",
+            "已修改任务： 1"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 2,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "T",
+                "description": "D",
+                "priority": "高",
+                "status": "完成"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cancel-and-return",
+      "steps": [
+        {
+          "stdin": "N\n1\n/cancel\n1\nT\n/cancel\n1\nT\nD\n/cancel\n1\n原始\n\n中\n4\n1\n0\n4\n1\n1\n/cancel\n4\n/cancel\n5\n1\n/cancel\n6\n/cancel\n7\n/cancel\n7\n全部\n/cancel\n9\nno\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "已取消新增。",
+            "已取消新增。",
+            "已取消新增。",
+            "已新增任务： 1",
+            "已取消修改。",
+            "已取消修改。",
+            "已取消。",
+            "已取消删除。",
+            "已取消搜索。",
+            "已取消筛选。",
+            "已取消筛选。",
+            "已取消保存。"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 2,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "原始",
+                "description": "",
+                "priority": "中",
+                "status": "待办"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "unsaved-exit-return-discard",
+      "steps": [
+        {
+          "stdin": "N\n1\n内存\n\n中\n0\nno\n2\n0\nDISCARD\n",
+          "code": 0,
+          "contains": [
+            "有未保存修改",
+            "已返回菜单",
+            "任务 1 \"内存\"",
+            "有未保存修改",
+            "已退出。"
+          ],
+          "absent": true
+        }
+      ]
+    },
+    {
+      "id": "new-does-not-overwrite",
+      "steps": [
+        {
+          "stdin": "N\n9\nno\n0\n",
+          "code": 0,
+          "contains": [
+            "新建会话：尚未写入文件",
+            "将覆盖同名文件",
+            "已取消保存",
+            "已退出"
+          ],
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "explicit-empty-overwrite",
+      "steps": [
+        {
+          "stdin": "N\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "将覆盖同名文件",
+            "已保存： 0 项"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 1,
+            "tasks": []
+          }
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "delete-id-not-reused-after-reload",
+      "steps": [
+        {
+          "stdin": "L\n5\n4\nDELETE\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "已删除任务： 4",
+            "已保存： 0 项"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 5,
+            "tasks": []
+          }
+        },
+        {
+          "stdin": "L\n1\n新任务\n\n中\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "已加载： 0 项",
+            "已新增任务： 5"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 6,
+            "tasks": [
+              {
+                "id": 5,
+                "title": "新任务",
+                "description": "",
+                "priority": "中",
+                "status": "待办"
+              }
+            ]
+          }
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "special-characters-roundtrip",
+      "steps": [
+        {
+          "stdin": "L\n3\n1\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "任务 1 \"中文 \\\"引号\\\" \\\\路径🙂\"",
+            "说明： \"第一行\\n第二行\\t#[]\"",
+            "已保存： 1 项"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 2,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "中文 \"引号\" \\路径🙂",
+                "description": "第一行\n第二行\t#[]",
+                "priority": "高",
+                "status": "进行中"
+              }
+            ]
+          }
+        },
+        {
+          "stdin": "L\n3\n1\n0\n",
+          "code": 0,
+          "contains": [
+            "任务 1 \"中文 \\\"引号\\\" \\\\路径🙂\"",
+            "说明： \"第一行\\n第二行\\t#[]\""
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 2,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "中文 \"引号\" \\路径🙂",
+                "description": "第一行\n第二行\t#[]",
+                "priority": "高",
+                "status": "进行中"
+              }
+            ]
+          },
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "source": "apps/examples/demo.json"
+      }
+    },
+    {
+      "id": "search-filter-statistics",
+      "steps": [
+        {
+          "stdin": "L\n6\nAlpha\n6\nalpha\n6\nneedle\n6\nNO\n7\n全部\n高\n7\n完成\n高\n7\n进行中\n全部\n8\n0\n",
+          "code": 0,
+          "contains": [
+            "搜索匹配： 1",
+            "搜索匹配： 1",
+            "搜索匹配： 2",
+            "搜索匹配： 0",
+            "筛选匹配： 2",
+            "筛选匹配： 0",
+            "筛选匹配： 1",
+            "统计总数： 3",
+            "状态：待办 1 进行中 1 完成 1",
+            "优先级：高 2 中 1 低 0"
+          ],
+          "unchanged": true,
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 4,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "Alpha",
+                "description": "needle",
+                "priority": "高",
+                "status": "待办"
+              },
+              {
+                "id": 2,
+                "title": "alpha",
+                "description": "其他",
+                "priority": "中",
+                "status": "完成"
+              },
+              {
+                "id": 3,
+                "title": "Beta",
+                "description": "needle",
+                "priority": "高",
+                "status": "进行中"
+              }
+            ]
+          }
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 4, \"tasks\": [{\"id\": 1, \"title\": \"Alpha\", \"description\": \"needle\", \"priority\": \"高\", \"status\": \"待办\"}, {\"id\": 2, \"title\": \"alpha\", \"description\": \"其他\", \"priority\": \"中\", \"status\": \"完成\"}, {\"id\": 3, \"title\": \"Beta\", \"description\": \"needle\", \"priority\": \"高\", \"status\": \"进行中\"}]}"
+      }
+    },
+    {
+      "id": "length-boundaries",
+      "steps": [
+        {
+          "stdin": "N\n1\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\nyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\n低\n9\nSAVE\n0\n",
+          "code": 0,
+          "contains": [
+            "输入无效",
+            "输入无效",
+            "已新增任务： 1"
+          ],
+          "expected_data": {
+            "format": "zj-tasks-v1",
+            "next_id": 2,
+            "tasks": [
+              {
+                "id": 1,
+                "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "description": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+                "priority": "低",
+                "status": "待办"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing-file",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "正在只读加载并校验"
+          ],
+          "error": "read: FileNotFoundError:",
+          "absent": true
+        }
+      ]
+    },
+    {
+      "id": "corrupt-json",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "正在只读加载并校验"
+          ],
+          "error": "unjson: JSONDecodeError:",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{broken"
+      }
+    },
+    {
+      "id": "invalid-utf8",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "正在只读加载并校验"
+          ],
+          "error": "read: UnicodeDecodeError:",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "hex": "ff"
+      }
+    },
+    {
+      "id": "invalid-data-root-array",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 根必须是对象"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "[]"
+      }
+    },
+    {
+      "id": "invalid-data-wrong-version",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 不支持的数据版本"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"wrong\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-tasks-not-array",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： tasks 必须是数组"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": {}}"
+      }
+    },
+    {
+      "id": "invalid-data-duplicate-id",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 存在重复 ID"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1, \"title\": \"a\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}, {\"id\": 1, \"title\": \"b\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-next-id-collision",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： ID 必须为正且小于 next_id"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 1, \"tasks\": [{\"id\": 1, \"title\": \"a\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-boolean-id",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 任务 ID 必须为正整数"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": true, \"title\": \"a\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-float-id",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 任务 ID 必须为正整数"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1.0, \"title\": \"a\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-blank-title",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 标题须含非空白字符"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1, \"title\": \" \\t\", \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-wrong-title-type",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 标题必须是字符串"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1, \"title\": [], \"description\": \"\", \"priority\": \"中\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-wrong-priority",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 优先级必须为高"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1, \"title\": \"a\", \"description\": \"\", \"priority\": \"urgent\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-wrong-status",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： 状态必须为待办"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 2, \"tasks\": [{\"id\": 1, \"title\": \"a\", \"description\": \"\", \"priority\": \"中\", \"status\": \"bad\"}]}"
+      }
+    },
+    {
+      "id": "invalid-data-boolean-next-id",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： next_id 必须为正整数"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": true, \"tasks\": []}"
+      }
+    },
+    {
+      "id": "invalid-data-negative-next-id",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "数据错误： next_id 必须为正整数"
+          ],
+          "error": "assertion failed",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": -1, \"tasks\": []}"
+      }
+    },
+    {
+      "id": "missing-field",
+      "steps": [
+        {
+          "stdin": "L\n",
+          "code": 1,
+          "contains": [
+            "正在只读加载并校验"
+          ],
+          "error": "get: KeyError:",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"unexpected\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "save-failure",
+      "steps": [
+        {
+          "stdin": "N\n9\nSAVE\n",
+          "code": 1,
+          "contains": [
+            "将覆盖同名文件"
+          ],
+          "error": "write:",
+          "directory_unchanged": true
+        }
+      ],
+      "initial": {
+        "directory": true
+      }
+    },
+    {
+      "id": "eof-start",
+      "steps": [
+        {
+          "stdin": "",
+          "code": 1,
+          "contains": [
+            "EOF 将退出1"
+          ],
+          "error": "ask: EOFError:",
+          "absent": true
+        }
+      ]
+    },
+    {
+      "id": "eof-dirty-preserves-file",
+      "steps": [
+        {
+          "stdin": "N\n1\n内存\n\n中\n",
+          "code": 1,
+          "contains": [
+            "已新增任务： 1"
+          ],
+          "error": "ask: EOFError:",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "eof-delete-confirmation",
+      "steps": [
+        {
+          "stdin": "L\n5\n4\n",
+          "code": 1,
+          "contains": [
+            "删除不可撤销"
+          ],
+          "error": "ask: EOFError:",
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 5, \"tasks\": [{\"id\": 4, \"title\": \"原文件\", \"description\": \"保留\", \"priority\": \"低\", \"status\": \"待办\"}]}"
+      }
+    },
+    {
+      "id": "id-exhausted",
+      "steps": [
+        {
+          "stdin": "L\n1\n0\n",
+          "code": 0,
+          "contains": [
+            "ID 已用尽"
+          ],
+          "unchanged": true
+        }
+      ],
+      "initial": {
+        "text": "{\"format\": \"zj-tasks-v1\", \"next_id\": 1000000000, \"tasks\": []}"
+      }
+    },
+    {
+      "id": "startup-cancel",
+      "steps": [
+        {
+          "stdin": "/cancel\n",
+          "code": 0,
+          "contains": [
+            "已退出"
+          ],
+          "absent": true
+        }
+      ]
+    }
+  ]
+}
