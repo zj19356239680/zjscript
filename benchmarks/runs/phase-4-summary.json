@@ -1,0 +1,62 @@
+{
+  "raw_run_id": "73d1bf2273684cee84d7e696e5f96697",
+  "unit": "seconds",
+  "ratio_formula": "median(ZJ seconds) / median(Python seconds)",
+  "rows": [
+    {
+      "workload": "loop",
+      "n": 100000,
+      "reference_result": 4799685,
+      "zj": {
+        "count": 5,
+        "median_seconds": 0.7670803,
+        "min_seconds": 0.7519419,
+        "max_seconds": 0.7719902
+      },
+      "python": {
+        "count": 5,
+        "median_seconds": 0.0556323,
+        "min_seconds": 0.0506027,
+        "max_seconds": 0.0577698
+      },
+      "ratio_zj_over_python": 13.78839810685519
+    },
+    {
+      "workload": "calls",
+      "n": 30000,
+      "reference_result": 1350165000,
+      "zj": {
+        "count": 5,
+        "median_seconds": 0.3869998,
+        "min_seconds": 0.3788967,
+        "max_seconds": 0.4004332
+      },
+      "python": {
+        "count": 5,
+        "median_seconds": 0.0512498,
+        "min_seconds": 0.0473164,
+        "max_seconds": 0.0535814
+      },
+      "ratio_zj_over_python": 7.551245078029573
+    },
+    {
+      "workload": "containers",
+      "n": 20000,
+      "reference_result": 979289,
+      "zj": {
+        "count": 5,
+        "median_seconds": 0.5352726,
+        "min_seconds": 0.5253092,
+        "max_seconds": 0.549631
+      },
+      "python": {
+        "count": 5,
+        "median_seconds": 0.0571477,
+        "min_seconds": 0.0541258,
+        "max_seconds": 0.060134
+      },
+      "ratio_zj_over_python": 9.366476691100429
+    }
+  ],
+  "raw_sha256": "4b45d3e6e11c20637dc6e4cc68d22c08f8d43d798c4336da9756fcbc8394687c"
+}

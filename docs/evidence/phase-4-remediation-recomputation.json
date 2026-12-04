@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "source_root": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript",
+  "recorded_root": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript",
+  "tool_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\recompute.py",
+  "tool_sha256": "8ceacacfb24654b1743d3b55cbac7d64890efa0b032d5521f4ec0419148a6e27",
+  "mapping": "recorded path relative to explicit recorded root, resolved under source root; no fallback",
+  "statistics": {
+    "passed": true,
+    "issues": [],
+    "independent_rows": [
+      {
+        "workload": "loop",
+        "reference_result": 4799685,
+        "n": 100000,
+        "zj": {
+          "count": 5,
+          "median_seconds": 0.7670803,
+          "min_seconds": 0.7519419,
+          "max_seconds": 0.7719902
+        },
+        "python": {
+          "count": 5,
+          "median_seconds": 0.0556323,
+          "min_seconds": 0.0506027,
+          "max_seconds": 0.0577698
+        },
+        "ratio_zj_over_python": 13.78839810685519
+      },
+      {
+        "workload": "calls",
+        "reference_result": 1350165000,
+        "n": 30000,
+        "zj": {
+          "count": 5,
+          "median_seconds": 0.3869998,
+          "min_seconds": 0.3788967,
+          "max_seconds": 0.4004332
+        },
+        "python": {
+          "count": 5,
+          "median_seconds": 0.0512498,
+          "min_seconds": 0.0473164,
+          "max_seconds": 0.0535814
+        },
+        "ratio_zj_over_python": 7.551245078029573
+      },
+      {
+        "workload": "containers",
+        "reference_result": 979289,
+        "n": 20000,
+        "zj": {
+          "count": 5,
+          "median_seconds": 0.5352726,
+          "min_seconds": 0.5253092,
+          "max_seconds": 0.549631
+        },
+        "python": {
+          "count": 5,
+          "median_seconds": 0.0571477,
+          "min_seconds": 0.0541258,
+          "max_seconds": 0.060134
+        },
+        "ratio_zj_over_python": 9.366476691100429
+      }
+    ]
+  },
+  "sources": {
+    "passed": true,
+    "issues": [],
+    "files": [
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "relative_path": "zj.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "expected_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+        "actual_sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+        "relative_path": "benchmarks/run.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+        "expected_sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257",
+        "actual_sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py",
+        "relative_path": "benchmarks/references.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py",
+        "expected_sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46",
+        "actual_sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\suite.json",
+        "relative_path": "benchmarks/suite.json",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\suite.json",
+        "expected_sha256": "9da8be02b2541326fdb6bb9046314c250c104c2405adf74e9327fa6b9a718e21",
+        "actual_sha256": "9da8be02b2541326fdb6bb9046314c250c104c2405adf74e9327fa6b9a718e21",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj",
+        "relative_path": "benchmarks/workloads/loop.zj",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj",
+        "expected_sha256": "1d8ad32b82cd165a6814b6f03198f70ca7cde35d4698ec2b3d763bbb05231d68",
+        "actual_sha256": "1d8ad32b82cd165a6814b6f03198f70ca7cde35d4698ec2b3d763bbb05231d68",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py",
+        "relative_path": "benchmarks/workloads/loop.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py",
+        "expected_sha256": "567e0acf5847b236b4ae7fcb1b47d3c624a0dbf2984b103b514c18c7144c635d",
+        "actual_sha256": "567e0acf5847b236b4ae7fcb1b47d3c624a0dbf2984b103b514c18c7144c635d",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj",
+        "relative_path": "benchmarks/workloads/calls.zj",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj",
+        "expected_sha256": "3e7fb58408db6aa93ce35fbaf4f14612a4ee20d565fd7102cdc8ca2763e45dfc",
+        "actual_sha256": "3e7fb58408db6aa93ce35fbaf4f14612a4ee20d565fd7102cdc8ca2763e45dfc",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py",
+        "relative_path": "benchmarks/workloads/calls.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py",
+        "expected_sha256": "545603bd76af4d5720e64a2402907ce2e28796389fa922790bdbc0d727e24e53",
+        "actual_sha256": "545603bd76af4d5720e64a2402907ce2e28796389fa922790bdbc0d727e24e53",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj",
+        "relative_path": "benchmarks/workloads/containers.zj",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj",
+        "expected_sha256": "dff2b6dc3b00d2d89df9a9f4c5652abbd315c1ecfe11b4237a152b4796b77e7d",
+        "actual_sha256": "dff2b6dc3b00d2d89df9a9f4c5652abbd315c1ecfe11b4237a152b4796b77e7d",
+        "passed": true
+      },
+      {
+        "recorded_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py",
+        "relative_path": "benchmarks/workloads/containers.py",
+        "actual_path": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py",
+        "expected_sha256": "f07b03d0fdbab51e6fef74c2af0218e4783dfb3bedcd1e18951b07fc5a447171",
+        "actual_sha256": "f07b03d0fdbab51e6fef74c2af0218e4783dfb3bedcd1e18951b07fc5a447171",
+        "passed": true
+      }
+    ]
+  },
+  "raw_sha256": "4b45d3e6e11c20637dc6e4cc68d22c08f8d43d798c4336da9756fcbc8394687c"
+}

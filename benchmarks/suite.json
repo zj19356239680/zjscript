@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "workloads": [
+    {"id": "loop", "algorithm": "i=0..n-1逐项累加i%97；单个while循环", "reference": "mod97", "n": 100000, "calibration_n": 1000, "zj": "workloads/loop.zj", "python": "workloads/loop.py"},
+    {"id": "calls", "algorithm": "i=0..n-1每轮调用transform(i)=3*i+7并累加；不内联", "reference": "affine", "n": 30000, "calibration_n": 300, "zj": "workloads/calls.zj", "python": "workloads/calls.py"},
+    {"id": "containers", "algorithm": "第一轮创建n个含id/value的结构并追加数组；第二轮索引读取、更新value为i%97+1并累加", "reference": "containers", "n": 20000, "calibration_n": 200, "zj": "workloads/containers.zj", "python": "workloads/containers.py"}
+  ]
+}

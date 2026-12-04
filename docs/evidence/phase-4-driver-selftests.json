@@ -1,0 +1,1333 @@
+{
+  "checks": [
+    {
+      "id": "wrong-output",
+      "passed": true,
+      "measurement": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+          "--suite",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\wrong-output.json",
+          "--timeout",
+          "5"
+        ],
+        "returncode": 1,
+        "stdout": "01 warmup fixture zj 0.083886s failed\nEXPERIMENT FAILED\nRaw record: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\wrong-output.json\n",
+        "stderr": ""
+      },
+      "raw": {
+        "schema": 1,
+        "run_id": "216678a07a734bb7b94c5c1086cda20e",
+        "started": {
+          "utc": "2026-12-03T16:28:16.168033+00:00",
+          "asia_shanghai": "2026-12-04T00:28:16.168033+08:00"
+        },
+        "profile": "formal",
+        "scope": "complete subprocess wall time including startup, input, source read/parse, execution, output and exit",
+        "environment": {
+          "os": "Windows-11-10.0.26200-SP0",
+          "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+          "cpu_diagnostic": "",
+          "logical_cpus": 24,
+          "python_version": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+          "python_implementation": "CPython",
+          "python_executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "python_base_executable": "C:\\Users\\zhoujian\\AppData\\Roaming\\uv\\python\\cpython-3.14.4-windows-x86_64-none\\python.exe",
+          "driver_optimize": 0,
+          "git": {
+            "commit": "9c877a3cac7bb59db6d0d3ca8adda1424e9f117c",
+            "commit_diagnostic": "",
+            "branch": "main",
+            "branch_diagnostic": "",
+            "status": "M benchmarks/run.py\n?? benchmarks/history/initial-report.md\n?? benchmarks/history/initial-run.py\n?? benchmarks/references.py\n?? benchmarks/runs/phase-4-calibration.json\n?? benchmarks/selftest.py\n?? benchmarks/suite.json\n?? benchmarks/summarize.py\n?? benchmarks/workloads/calls.py\n?? benchmarks/workloads/calls.zj\n?? benchmarks/workloads/containers.py\n?? benchmarks/workloads/containers.zj\n?? benchmarks/workloads/loop.py\n?? benchmarks/workloads/loop.zj\n?? docs/evidence/phase-4-driver-selftests.json",
+            "status_diagnostic": "",
+            "dirty": true
+          },
+          "timer": {
+            "implementation": "QueryPerformanceCounter()",
+            "monotonic": true,
+            "adjustable": false,
+            "resolution": 1e-07
+          }
+        },
+        "sources": {
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py": {
+            "sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py": {
+            "sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py": {
+            "sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json": {
+            "sha256": "aa8cb45b978108fa62c230b3437cc0020dd32f7fe7f7feb455c609d43ea81bd0"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj": {
+            "sha256": "a482e2c10cd929f498a5ffcaaa9b0d531802784e926d1ac1a21cc7ecedd34b42"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py": {
+            "sha256": "2f6e30225bb3fa09c3bd5ed99456aa2e5a56a36718ee106854e454dac09dd854"
+          }
+        },
+        "workloads": [
+          {
+            "id": "fixture",
+            "algorithm": "isolated fixture",
+            "reference": "mod97",
+            "n": 1,
+            "calibration_n": 1,
+            "zj": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj",
+            "python": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py",
+            "input_n": 1,
+            "reference_result": 0,
+            "expected_stdout": "0\n"
+          }
+        ],
+        "schedule": [
+          {
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 2,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 3,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 4,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 5,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 6,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 7,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 8,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 9,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 10,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 11,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 12,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "python"
+          }
+        ],
+        "samples": [
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:16.450524+00:00",
+              "asia_shanghai": "2026-12-04T00:28:16.450524+08:00"
+            },
+            "returncode": 0,
+            "stdout": "999\n",
+            "stderr": "",
+            "status": "failed",
+            "output_valid": false,
+            "failure": "output_mismatch",
+            "elapsed_ns": 83885900,
+            "elapsed_seconds": 0.0838859,
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          }
+        ],
+        "complete": false,
+        "eligible_for_conclusions": false,
+        "failure": {
+          "kind": "output_mismatch",
+          "ordinal": 1
+        },
+        "summary": null,
+        "parameters": {
+          "warmups_each": 1,
+          "measurements_each": 5,
+          "timeout_seconds": 5.0
+        },
+        "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-benchmark-gcfxt2q0",
+        "cwd_cleaned": true,
+        "exit_code": 1,
+        "finished": {
+          "utc": "2026-12-03T16:28:16.534833+00:00",
+          "asia_shanghai": "2026-12-04T00:28:16.534833+08:00"
+        }
+      },
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\wrong-output.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\wrong-output-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: not a successful complete formal experiment\n"
+      }
+    },
+    {
+      "id": "nonzero-exit",
+      "passed": true,
+      "measurement": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+          "--suite",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\nonzero-exit.json",
+          "--timeout",
+          "5"
+        ],
+        "returncode": 1,
+        "stdout": "01 warmup fixture zj 0.084252s failed\nEXPERIMENT FAILED\nRaw record: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\nonzero-exit.json\n",
+        "stderr": ""
+      },
+      "raw": {
+        "schema": 1,
+        "run_id": "e1f7c51065314bfbba07ec52a2c9c9bd",
+        "started": {
+          "utc": "2026-12-03T16:28:16.866770+00:00",
+          "asia_shanghai": "2026-12-04T00:28:16.866770+08:00"
+        },
+        "profile": "formal",
+        "scope": "complete subprocess wall time including startup, input, source read/parse, execution, output and exit",
+        "environment": {
+          "os": "Windows-11-10.0.26200-SP0",
+          "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+          "cpu_diagnostic": "",
+          "logical_cpus": 24,
+          "python_version": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+          "python_implementation": "CPython",
+          "python_executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "python_base_executable": "C:\\Users\\zhoujian\\AppData\\Roaming\\uv\\python\\cpython-3.14.4-windows-x86_64-none\\python.exe",
+          "driver_optimize": 0,
+          "git": {
+            "commit": "9c877a3cac7bb59db6d0d3ca8adda1424e9f117c",
+            "commit_diagnostic": "",
+            "branch": "main",
+            "branch_diagnostic": "",
+            "status": "M benchmarks/run.py\n?? benchmarks/history/initial-report.md\n?? benchmarks/history/initial-run.py\n?? benchmarks/references.py\n?? benchmarks/runs/phase-4-calibration.json\n?? benchmarks/selftest.py\n?? benchmarks/suite.json\n?? benchmarks/summarize.py\n?? benchmarks/workloads/calls.py\n?? benchmarks/workloads/calls.zj\n?? benchmarks/workloads/containers.py\n?? benchmarks/workloads/containers.zj\n?? benchmarks/workloads/loop.py\n?? benchmarks/workloads/loop.zj\n?? docs/evidence/phase-4-driver-selftests.json",
+            "status_diagnostic": "",
+            "dirty": true
+          },
+          "timer": {
+            "implementation": "QueryPerformanceCounter()",
+            "monotonic": true,
+            "adjustable": false,
+            "resolution": 1e-07
+          }
+        },
+        "sources": {
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py": {
+            "sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py": {
+            "sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py": {
+            "sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json": {
+            "sha256": "aa8cb45b978108fa62c230b3437cc0020dd32f7fe7f7feb455c609d43ea81bd0"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj": {
+            "sha256": "8ff38bbebe6495243829e99971e7afed85769c48d65c84e0614abe24d0c6461f"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py": {
+            "sha256": "2f6e30225bb3fa09c3bd5ed99456aa2e5a56a36718ee106854e454dac09dd854"
+          }
+        },
+        "workloads": [
+          {
+            "id": "fixture",
+            "algorithm": "isolated fixture",
+            "reference": "mod97",
+            "n": 1,
+            "calibration_n": 1,
+            "zj": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj",
+            "python": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py",
+            "input_n": 1,
+            "reference_result": 0,
+            "expected_stdout": "0\n"
+          }
+        ],
+        "schedule": [
+          {
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 2,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 3,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 4,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 5,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 6,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 7,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 8,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 9,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 10,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 11,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 12,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "python"
+          }
+        ],
+        "samples": [
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:17.112059+00:00",
+              "asia_shanghai": "2026-12-04T00:28:17.112059+08:00"
+            },
+            "returncode": 1,
+            "stdout": "",
+            "stderr": "ZJ error: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj:1:1: assertion failed\n",
+            "status": "failed",
+            "output_valid": false,
+            "failure": "nonzero_exit",
+            "elapsed_ns": 84251700,
+            "elapsed_seconds": 0.0842517,
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          }
+        ],
+        "complete": false,
+        "eligible_for_conclusions": false,
+        "failure": {
+          "kind": "nonzero_exit",
+          "ordinal": 1
+        },
+        "summary": null,
+        "parameters": {
+          "warmups_each": 1,
+          "measurements_each": 5,
+          "timeout_seconds": 5.0
+        },
+        "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-benchmark-mi6fmkv2",
+        "cwd_cleaned": true,
+        "exit_code": 1,
+        "finished": {
+          "utc": "2026-12-03T16:28:17.196705+00:00",
+          "asia_shanghai": "2026-12-04T00:28:17.196705+08:00"
+        }
+      },
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\nonzero-exit.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\nonzero-exit-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: not a successful complete formal experiment\n"
+      }
+    },
+    {
+      "id": "timeout",
+      "passed": true,
+      "measurement": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+          "--suite",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\timeout.json",
+          "--timeout",
+          "0.2"
+        ],
+        "returncode": 1,
+        "stdout": "01 warmup fixture zj 0.209766s timeout\nEXPERIMENT FAILED\nRaw record: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\timeout.json\n",
+        "stderr": ""
+      },
+      "raw": {
+        "schema": 1,
+        "run_id": "7b14be6ba17045b58493492595f93ad6",
+        "started": {
+          "utc": "2026-12-03T16:28:17.477057+00:00",
+          "asia_shanghai": "2026-12-04T00:28:17.477057+08:00"
+        },
+        "profile": "formal",
+        "scope": "complete subprocess wall time including startup, input, source read/parse, execution, output and exit",
+        "environment": {
+          "os": "Windows-11-10.0.26200-SP0",
+          "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+          "cpu_diagnostic": "",
+          "logical_cpus": 24,
+          "python_version": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+          "python_implementation": "CPython",
+          "python_executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "python_base_executable": "C:\\Users\\zhoujian\\AppData\\Roaming\\uv\\python\\cpython-3.14.4-windows-x86_64-none\\python.exe",
+          "driver_optimize": 0,
+          "git": {
+            "commit": "9c877a3cac7bb59db6d0d3ca8adda1424e9f117c",
+            "commit_diagnostic": "",
+            "branch": "main",
+            "branch_diagnostic": "",
+            "status": "M benchmarks/run.py\n?? benchmarks/history/initial-report.md\n?? benchmarks/history/initial-run.py\n?? benchmarks/references.py\n?? benchmarks/runs/phase-4-calibration.json\n?? benchmarks/selftest.py\n?? benchmarks/suite.json\n?? benchmarks/summarize.py\n?? benchmarks/workloads/calls.py\n?? benchmarks/workloads/calls.zj\n?? benchmarks/workloads/containers.py\n?? benchmarks/workloads/containers.zj\n?? benchmarks/workloads/loop.py\n?? benchmarks/workloads/loop.zj\n?? docs/evidence/phase-4-driver-selftests.json",
+            "status_diagnostic": "",
+            "dirty": true
+          },
+          "timer": {
+            "implementation": "QueryPerformanceCounter()",
+            "monotonic": true,
+            "adjustable": false,
+            "resolution": 1e-07
+          }
+        },
+        "sources": {
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py": {
+            "sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py": {
+            "sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py": {
+            "sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json": {
+            "sha256": "aa8cb45b978108fa62c230b3437cc0020dd32f7fe7f7feb455c609d43ea81bd0"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj": {
+            "sha256": "d2bb938232ad008004ab5165df088a88a7501e36cdbeba6a27ca4e6ad40518eb"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py": {
+            "sha256": "2f6e30225bb3fa09c3bd5ed99456aa2e5a56a36718ee106854e454dac09dd854"
+          }
+        },
+        "workloads": [
+          {
+            "id": "fixture",
+            "algorithm": "isolated fixture",
+            "reference": "mod97",
+            "n": 1,
+            "calibration_n": 1,
+            "zj": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj",
+            "python": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py",
+            "input_n": 1,
+            "reference_result": 0,
+            "expected_stdout": "0\n"
+          }
+        ],
+        "schedule": [
+          {
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 2,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 3,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 4,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 5,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 6,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 7,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 8,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 9,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 10,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 11,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 12,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "python"
+          }
+        ],
+        "samples": [
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:17.736621+00:00",
+              "asia_shanghai": "2026-12-04T00:28:17.736621+08:00"
+            },
+            "returncode": null,
+            "stdout": "",
+            "stderr": "",
+            "status": "timeout",
+            "output_valid": false,
+            "failure": "timeout",
+            "elapsed_ns": 209765700,
+            "elapsed_seconds": 0.2097657,
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          }
+        ],
+        "complete": false,
+        "eligible_for_conclusions": false,
+        "failure": {
+          "kind": "timeout",
+          "ordinal": 1
+        },
+        "summary": null,
+        "parameters": {
+          "warmups_each": 1,
+          "measurements_each": 5,
+          "timeout_seconds": 0.2
+        },
+        "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-benchmark-g14v775f",
+        "cwd_cleaned": true,
+        "exit_code": 1,
+        "finished": {
+          "utc": "2026-12-03T16:28:17.946908+00:00",
+          "asia_shanghai": "2026-12-04T00:28:17.946908+08:00"
+        }
+      },
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\timeout.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\timeout-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: not a successful complete formal experiment\n"
+      }
+    },
+    {
+      "id": "complete-and-independent-recompute",
+      "passed": true,
+      "measurement": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+          "--suite",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\complete.json"
+        ],
+        "returncode": 0,
+        "stdout": "01 warmup fixture zj 0.083211s ok\n02 warmup fixture python 0.045240s ok\n03 measurement fixture zj 0.093505s ok\n04 measurement fixture python 0.045919s ok\n05 measurement fixture python 0.044004s ok\n06 measurement fixture zj 0.088051s ok\n07 measurement fixture zj 0.083352s ok\n08 measurement fixture python 0.048751s ok\n09 measurement fixture python 0.047483s ok\n10 measurement fixture zj 0.095359s ok\n11 measurement fixture zj 0.096875s ok\n12 measurement fixture python 0.054535s ok\nFORMAL COMPLETE\nRaw record: C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\complete.json\n",
+        "stderr": ""
+      },
+      "raw": {
+        "schema": 1,
+        "run_id": "f78697c0c76e4033b6550f25b2a10e43",
+        "started": {
+          "utc": "2026-12-03T16:28:18.223507+00:00",
+          "asia_shanghai": "2026-12-04T00:28:18.223507+08:00"
+        },
+        "profile": "formal",
+        "scope": "complete subprocess wall time including startup, input, source read/parse, execution, output and exit",
+        "environment": {
+          "os": "Windows-11-10.0.26200-SP0",
+          "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+          "cpu_diagnostic": "",
+          "logical_cpus": 24,
+          "python_version": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+          "python_implementation": "CPython",
+          "python_executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "python_base_executable": "C:\\Users\\zhoujian\\AppData\\Roaming\\uv\\python\\cpython-3.14.4-windows-x86_64-none\\python.exe",
+          "driver_optimize": 0,
+          "git": {
+            "commit": "9c877a3cac7bb59db6d0d3ca8adda1424e9f117c",
+            "commit_diagnostic": "",
+            "branch": "main",
+            "branch_diagnostic": "",
+            "status": "M benchmarks/run.py\n?? benchmarks/history/initial-report.md\n?? benchmarks/history/initial-run.py\n?? benchmarks/references.py\n?? benchmarks/runs/phase-4-calibration.json\n?? benchmarks/selftest.py\n?? benchmarks/suite.json\n?? benchmarks/summarize.py\n?? benchmarks/workloads/calls.py\n?? benchmarks/workloads/calls.zj\n?? benchmarks/workloads/containers.py\n?? benchmarks/workloads/containers.zj\n?? benchmarks/workloads/loop.py\n?? benchmarks/workloads/loop.zj\n?? docs/evidence/phase-4-driver-selftests.json",
+            "status_diagnostic": "",
+            "dirty": true
+          },
+          "timer": {
+            "implementation": "QueryPerformanceCounter()",
+            "monotonic": true,
+            "adjustable": false,
+            "resolution": 1e-07
+          }
+        },
+        "sources": {
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py": {
+            "sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py": {
+            "sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257"
+          },
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py": {
+            "sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json": {
+            "sha256": "aa8cb45b978108fa62c230b3437cc0020dd32f7fe7f7feb455c609d43ea81bd0"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj": {
+            "sha256": "01d2c91dc850e5bee3f119c89b310a1f0b5af447f1b46ef55d186e6c0875451c"
+          },
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py": {
+            "sha256": "2f6e30225bb3fa09c3bd5ed99456aa2e5a56a36718ee106854e454dac09dd854"
+          }
+        },
+        "workloads": [
+          {
+            "id": "fixture",
+            "algorithm": "isolated fixture",
+            "reference": "mod97",
+            "n": 1,
+            "calibration_n": 1,
+            "zj": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj",
+            "python": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py",
+            "input_n": 1,
+            "reference_result": 0,
+            "expected_stdout": "0\n"
+          }
+        ],
+        "schedule": [
+          {
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 2,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 3,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 4,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 5,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 6,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 7,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 8,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 9,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "ordinal": 10,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 11,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "ordinal": 12,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "python"
+          }
+        ],
+        "samples": [
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.482307+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.482307+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 83211100,
+            "elapsed_seconds": 0.0832111,
+            "ordinal": 1,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.565580+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.565580+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 45240300,
+            "elapsed_seconds": 0.0452403,
+            "ordinal": 2,
+            "phase": "warmup",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.610911+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.610911+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 93504600,
+            "elapsed_seconds": 0.0935046,
+            "ordinal": 3,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.704489+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.704489+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 45919200,
+            "elapsed_seconds": 0.0459192,
+            "ordinal": 4,
+            "phase": "measurement",
+            "round": 1,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.750459+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.750459+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 44004000,
+            "elapsed_seconds": 0.044004,
+            "ordinal": 5,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.794538+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.794538+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 88051100,
+            "elapsed_seconds": 0.0880511,
+            "ordinal": 6,
+            "phase": "measurement",
+            "round": 2,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.882665+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.882665+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 83351900,
+            "elapsed_seconds": 0.0833519,
+            "ordinal": 7,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:18.966064+00:00",
+              "asia_shanghai": "2026-12-04T00:28:18.966064+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 48751400,
+            "elapsed_seconds": 0.0487514,
+            "ordinal": 8,
+            "phase": "measurement",
+            "round": 3,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:19.014898+00:00",
+              "asia_shanghai": "2026-12-04T00:28:19.014898+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 47482800,
+            "elapsed_seconds": 0.0474828,
+            "ordinal": 9,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "python"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:19.062472+00:00",
+              "asia_shanghai": "2026-12-04T00:28:19.062472+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 95359500,
+            "elapsed_seconds": 0.0953595,
+            "ordinal": 10,
+            "phase": "measurement",
+            "round": 4,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.zj"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:19.157917+00:00",
+              "asia_shanghai": "2026-12-04T00:28:19.157917+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 96875000,
+            "elapsed_seconds": 0.096875,
+            "ordinal": 11,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "zj"
+          },
+          {
+            "command": [
+              "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+              "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\fixture.py"
+            ],
+            "stdin": "1\n",
+            "expected_stdout": "0\n",
+            "started": {
+              "utc": "2026-12-03T16:28:19.254873+00:00",
+              "asia_shanghai": "2026-12-04T00:28:19.254873+08:00"
+            },
+            "returncode": 0,
+            "stdout": "0\n",
+            "stderr": "",
+            "status": "ok",
+            "output_valid": true,
+            "failure": null,
+            "elapsed_ns": 54534800,
+            "elapsed_seconds": 0.0545348,
+            "ordinal": 12,
+            "phase": "measurement",
+            "round": 5,
+            "workload": "fixture",
+            "language": "python"
+          }
+        ],
+        "complete": true,
+        "eligible_for_conclusions": true,
+        "failure": null,
+        "summary": null,
+        "parameters": {
+          "warmups_each": 1,
+          "measurements_each": 5,
+          "timeout_seconds": 60
+        },
+        "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-benchmark-dc0ammzt",
+        "cwd_cleaned": true,
+        "exit_code": 0,
+        "finished": {
+          "utc": "2026-12-03T16:28:19.309933+00:00",
+          "asia_shanghai": "2026-12-04T00:28:19.309933+08:00"
+        }
+      },
+      "summary": {
+        "raw_run_id": "f78697c0c76e4033b6550f25b2a10e43",
+        "unit": "seconds",
+        "ratio_formula": "median(ZJ seconds) / median(Python seconds)",
+        "rows": [
+          {
+            "workload": "fixture",
+            "n": 1,
+            "reference_result": 0,
+            "zj": {
+              "count": 5,
+              "median_seconds": 0.0935046,
+              "min_seconds": 0.0833519,
+              "max_seconds": 0.096875
+            },
+            "python": {
+              "count": 5,
+              "median_seconds": 0.0474828,
+              "min_seconds": 0.044004,
+              "max_seconds": 0.0545348
+            },
+            "ratio_zj_over_python": 1.969230963633147
+          }
+        ],
+        "raw_sha256": "ba69b41fc06fb3af841ed7aa62fa686d847458cfb5211444c74e4128c97b3431"
+      }
+    },
+    {
+      "id": "reject-truncated",
+      "passed": true,
+      "injection": "truncated",
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\truncated.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\truncated-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: incomplete sample set\n"
+      }
+    },
+    {
+      "id": "reject-duplicate",
+      "passed": true,
+      "injection": "duplicate",
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\duplicate.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\duplicate-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: duplicate sample\n"
+      }
+    },
+    {
+      "id": "reject-bad-output-record",
+      "passed": true,
+      "injection": "bad-output-record",
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\bad-output-record.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\bad-output-record-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: failed or incorrect sample\n"
+      }
+    },
+    {
+      "id": "reject-calibration",
+      "passed": true,
+      "injection": "calibration",
+      "summary_attempt": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\calibration.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\calibration-summary.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: not a successful complete formal experiment\n"
+      }
+    },
+    {
+      "id": "no-overwrite-raw",
+      "passed": true,
+      "result": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py",
+          "--suite",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\suite.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\existing.json"
+        ],
+        "returncode": 2,
+        "stdout": "",
+        "stderr": "OUTPUT ERROR: [Errno 17] File exists: 'C:\\\\Users\\\\zhoujian\\\\AppData\\\\Local\\\\Temp\\\\zj-bench-selftest-x4e05st_\\\\existing.json'\n"
+      }
+    },
+    {
+      "id": "no-overwrite-summary",
+      "passed": true,
+      "result": {
+        "command": [
+          "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+          "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\summarize.py",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\complete.json",
+          "--output",
+          "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-bench-selftest-x4e05st_\\existing.json"
+        ],
+        "returncode": 1,
+        "stdout": "",
+        "stderr": "SUMMARY REJECTED: output already exists; no overwrite\n"
+      }
+    }
+  ],
+  "passed": true,
+  "count": 10,
+  "fixture_cleaned": true
+}

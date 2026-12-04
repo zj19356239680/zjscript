@@ -1,0 +1,67 @@
+S4 validation; 2026-12-04 Asia/Shanghai. Prior calibration and driver selftests are retained in their JSON records.
+COMMAND: python benchmarks/run.py --output benchmarks/runs/phase-4-formal.json
+01 warmup loop zj 0.797086s ok
+02 warmup loop python 0.060644s ok
+03 warmup calls python 0.052543s ok
+04 warmup calls zj 0.406759s ok
+05 warmup containers zj 0.564618s ok
+06 warmup containers python 0.056876s ok
+07 measurement loop zj 0.771990s ok
+08 measurement loop python 0.056001s ok
+09 measurement calls python 0.051729s ok
+10 measurement calls zj 0.386751s ok
+11 measurement containers zj 0.535273s ok
+12 measurement containers python 0.060134s ok
+13 measurement loop python 0.057770s ok
+14 measurement loop zj 0.766787s ok
+15 measurement calls zj 0.400433s ok
+16 measurement calls python 0.051250s ok
+17 measurement containers python 0.059137s ok
+18 measurement containers zj 0.549631s ok
+19 measurement loop zj 0.769445s ok
+20 measurement loop python 0.055632s ok
+21 measurement calls python 0.053581s ok
+22 measurement calls zj 0.397710s ok
+23 measurement containers zj 0.541454s ok
+24 measurement containers python 0.057148s ok
+25 measurement loop python 0.054879s ok
+26 measurement loop zj 0.751942s ok
+27 measurement calls zj 0.378897s ok
+28 measurement calls python 0.048382s ok
+29 measurement containers python 0.055100s ok
+30 measurement containers zj 0.529880s ok
+31 measurement loop zj 0.767080s ok
+32 measurement loop python 0.050603s ok
+33 measurement calls python 0.047316s ok
+34 measurement calls zj 0.387000s ok
+35 measurement containers zj 0.525309s ok
+36 measurement containers python 0.054126s ok
+FORMAL COMPLETE
+Raw record: C:\Users\zhoujian\OneDrive\文档\ZJScript\benchmarks\runs\phase-4-formal.json
+EXIT: 0
+COMMAND: python benchmarks/summarize.py benchmarks/runs/phase-4-formal.json --output benchmarks/runs/phase-4-summary.json --markdown benchmarks/runs/phase-4-table.md
+error: uv trampoline failed to spawn Python child process
+  Caused by: permission denied (os error 5)
+
+EXIT: 1
+RETRY: approved execution context after sandbox blocked Python startup; no measurement rerun.
+COMMAND: python benchmarks/summarize.py benchmarks/runs/phase-4-formal.json --output benchmarks/runs/phase-4-summary.json --markdown benchmarks/runs/phase-4-table.md
+| 负载 | n | 校验结果 | ZJ 中位数 s | ZJ 最小–最大 s | Python 中位数 s | Python 最小–最大 s | ZJ/Python |
+|---|---:|---:|---:|---|---:|---|---:|
+| loop | 100000 | 4799685 | 0.767080 | 0.751942–0.771990 | 0.055632 | 0.050603–0.057770 | 13.79 |
+| calls | 30000 | 1350165000 | 0.387000 | 0.378897–0.400433 | 0.051250 | 0.047316–0.053581 | 7.55 |
+| containers | 20000 | 979289 | 0.535273 | 0.525309–0.549631 | 0.057148 | 0.054126–0.060134 | 9.37 |
+
+EXIT: 0
+COMMAND: python benchmarks/recompute.py benchmarks/runs/phase-4-formal.json benchmarks/runs/phase-4-summary.json --output docs/evidence/phase-4-recomputation.json
+Independent recomputation: PASS rows=3
+EXIT: 0
+COMMAND: python tests/run.py
+Summary: {"language": {"total": 186, "passed": 186}, "cli": {"total": 5, "passed": 5}, "document": {"total": 5, "passed": 5}, "selftests": {"total": 34, "passed": 34}, "applications": {"total": 34, "passed": 34}, "application_selftests": {"total": 2, "passed": 2}}
+Report: C:\Users\zhoujian\AppData\Local\Temp\zjscript-test-reports\05032074673449fe9eb49ec25cf8cf70.json
+PASS
+EXIT: 0
+COMMAND: git diff --check
+warning: in the working copy of 'benchmarks/run.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/development-log.md', LF will be replaced by CRLF the next time Git touches it
+EXIT: 0

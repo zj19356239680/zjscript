@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "run_id": "410eefe056bb4ac0aaa62fb44351abdb",
+  "started": {
+    "utc": "2026-12-03T16:27:04.661214+00:00",
+    "asia_shanghai": "2026-12-04T00:27:04.661214+08:00"
+  },
+  "profile": "calibration",
+  "scope": "complete subprocess wall time including startup, input, source read/parse, execution, output and exit",
+  "environment": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "cpu_diagnostic": "",
+    "logical_cpus": 24,
+    "python_version": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "python_executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+    "python_base_executable": "C:\\Users\\zhoujian\\AppData\\Roaming\\uv\\python\\cpython-3.14.4-windows-x86_64-none\\python.exe",
+    "driver_optimize": 0,
+    "git": {
+      "commit": "9c877a3cac7bb59db6d0d3ca8adda1424e9f117c",
+      "commit_diagnostic": "",
+      "branch": "main",
+      "branch_diagnostic": "",
+      "status": "M benchmarks/run.py\n?? benchmarks/history/initial-report.md\n?? benchmarks/history/initial-run.py\n?? benchmarks/references.py\n?? benchmarks/runs/phase-4-calibration.json\n?? benchmarks/suite.json\n?? benchmarks/summarize.py\n?? benchmarks/workloads/calls.py\n?? benchmarks/workloads/calls.zj\n?? benchmarks/workloads/containers.py\n?? benchmarks/workloads/containers.zj\n?? benchmarks/workloads/loop.py\n?? benchmarks/workloads/loop.zj",
+      "status_diagnostic": "",
+      "dirty": true
+    },
+    "timer": {
+      "implementation": "QueryPerformanceCounter()",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-07
+    }
+  },
+  "sources": {
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py": {
+      "sha256": "d4d9cb26afafca0aed9af8f598a8dc3c19975d5698fb96426cb05a960593d324"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\run.py": {
+      "sha256": "ee5d4947455bd04e63da647c36f0d9e1afe74710f2a2a81b18c0cc8d7ac9b257"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\references.py": {
+      "sha256": "8e7f5294444db14174fbf0674191f90021fc10b1cdc121a0c77295d7f797cf46"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\suite.json": {
+      "sha256": "9da8be02b2541326fdb6bb9046314c250c104c2405adf74e9327fa6b9a718e21"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj": {
+      "sha256": "1d8ad32b82cd165a6814b6f03198f70ca7cde35d4698ec2b3d763bbb05231d68"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py": {
+      "sha256": "567e0acf5847b236b4ae7fcb1b47d3c624a0dbf2984b103b514c18c7144c635d"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj": {
+      "sha256": "3e7fb58408db6aa93ce35fbaf4f14612a4ee20d565fd7102cdc8ca2763e45dfc"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py": {
+      "sha256": "545603bd76af4d5720e64a2402907ce2e28796389fa922790bdbc0d727e24e53"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj": {
+      "sha256": "dff2b6dc3b00d2d89df9a9f4c5652abbd315c1ecfe11b4237a152b4796b77e7d"
+    },
+    "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py": {
+      "sha256": "f07b03d0fdbab51e6fef74c2af0218e4783dfb3bedcd1e18951b07fc5a447171"
+    }
+  },
+  "workloads": [
+    {
+      "id": "loop",
+      "algorithm": "i=0..n-1逐项累加i%97；单个while循环",
+      "reference": "mod97",
+      "n": 100000,
+      "calibration_n": 1000,
+      "zj": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj",
+      "python": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py",
+      "input_n": 1000,
+      "reference_result": 46995,
+      "expected_stdout": "46995\n"
+    },
+    {
+      "id": "calls",
+      "algorithm": "i=0..n-1每轮调用transform(i)=3*i+7并累加；不内联",
+      "reference": "affine",
+      "n": 30000,
+      "calibration_n": 300,
+      "zj": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj",
+      "python": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py",
+      "input_n": 300,
+      "reference_result": 136650,
+      "expected_stdout": "136650\n"
+    },
+    {
+      "id": "containers",
+      "algorithm": "第一轮创建n个含id/value的结构并追加数组；第二轮索引读取、更新value为i%97+1并累加",
+      "reference": "containers",
+      "n": 20000,
+      "calibration_n": 200,
+      "zj": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj",
+      "python": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py",
+      "input_n": 200,
+      "reference_result": 9527,
+      "expected_stdout": "9527\n"
+    }
+  ],
+  "schedule": [
+    {
+      "ordinal": 1,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "loop",
+      "language": "zj"
+    },
+    {
+      "ordinal": 2,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "loop",
+      "language": "python"
+    },
+    {
+      "ordinal": 3,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "calls",
+      "language": "python"
+    },
+    {
+      "ordinal": 4,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "calls",
+      "language": "zj"
+    },
+    {
+      "ordinal": 5,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "containers",
+      "language": "zj"
+    },
+    {
+      "ordinal": 6,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "containers",
+      "language": "python"
+    },
+    {
+      "ordinal": 7,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "loop",
+      "language": "zj"
+    },
+    {
+      "ordinal": 8,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "loop",
+      "language": "python"
+    },
+    {
+      "ordinal": 9,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "calls",
+      "language": "python"
+    },
+    {
+      "ordinal": 10,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "calls",
+      "language": "zj"
+    },
+    {
+      "ordinal": 11,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "containers",
+      "language": "zj"
+    },
+    {
+      "ordinal": 12,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "containers",
+      "language": "python"
+    }
+  ],
+  "samples": [
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj"
+      ],
+      "stdin": "1000\n",
+      "expected_stdout": "46995\n",
+      "started": {
+        "utc": "2026-12-03T16:27:04.932774+00:00",
+        "asia_shanghai": "2026-12-04T00:27:04.932774+08:00"
+      },
+      "returncode": 0,
+      "stdout": "46995\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 97419900,
+      "elapsed_seconds": 0.0974199,
+      "ordinal": 1,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "loop",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py"
+      ],
+      "stdin": "1000\n",
+      "expected_stdout": "46995\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.030263+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.030263+08:00"
+      },
+      "returncode": 0,
+      "stdout": "46995\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 49229700,
+      "elapsed_seconds": 0.0492297,
+      "ordinal": 2,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "loop",
+      "language": "python"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py"
+      ],
+      "stdin": "300\n",
+      "expected_stdout": "136650\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.079552+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.079552+08:00"
+      },
+      "returncode": 0,
+      "stdout": "136650\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 46762000,
+      "elapsed_seconds": 0.046762,
+      "ordinal": 3,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "calls",
+      "language": "python"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj"
+      ],
+      "stdin": "300\n",
+      "expected_stdout": "136650\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.126407+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.126407+08:00"
+      },
+      "returncode": 0,
+      "stdout": "136650\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 91230300,
+      "elapsed_seconds": 0.0912303,
+      "ordinal": 4,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "calls",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj"
+      ],
+      "stdin": "200\n",
+      "expected_stdout": "9527\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.217717+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.217717+08:00"
+      },
+      "returncode": 0,
+      "stdout": "9527\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 85995700,
+      "elapsed_seconds": 0.0859957,
+      "ordinal": 5,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "containers",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py"
+      ],
+      "stdin": "200\n",
+      "expected_stdout": "9527\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.303771+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.303771+08:00"
+      },
+      "returncode": 0,
+      "stdout": "9527\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 45277800,
+      "elapsed_seconds": 0.0452778,
+      "ordinal": 6,
+      "phase": "warmup",
+      "round": 1,
+      "workload": "containers",
+      "language": "python"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.zj"
+      ],
+      "stdin": "1000\n",
+      "expected_stdout": "46995\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.349127+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.349127+08:00"
+      },
+      "returncode": 0,
+      "stdout": "46995\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 91345300,
+      "elapsed_seconds": 0.0913453,
+      "ordinal": 7,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "loop",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\loop.py"
+      ],
+      "stdin": "1000\n",
+      "expected_stdout": "46995\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.440526+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.440526+08:00"
+      },
+      "returncode": 0,
+      "stdout": "46995\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 69556200,
+      "elapsed_seconds": 0.0695562,
+      "ordinal": 8,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "loop",
+      "language": "python"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.py"
+      ],
+      "stdin": "300\n",
+      "expected_stdout": "136650\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.510142+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.510142+08:00"
+      },
+      "returncode": 0,
+      "stdout": "136650\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 42030400,
+      "elapsed_seconds": 0.0420304,
+      "ordinal": 9,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "calls",
+      "language": "python"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\calls.zj"
+      ],
+      "stdin": "300\n",
+      "expected_stdout": "136650\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.552252+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.552252+08:00"
+      },
+      "returncode": 0,
+      "stdout": "136650\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 86622700,
+      "elapsed_seconds": 0.0866227,
+      "ordinal": 10,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "calls",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\zj.py",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.zj"
+      ],
+      "stdin": "200\n",
+      "expected_stdout": "9527\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.638945+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.638945+08:00"
+      },
+      "returncode": 0,
+      "stdout": "9527\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 88969000,
+      "elapsed_seconds": 0.088969,
+      "ordinal": 11,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "containers",
+      "language": "zj"
+    },
+    {
+      "command": [
+        "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript\\benchmarks\\workloads\\containers.py"
+      ],
+      "stdin": "200\n",
+      "expected_stdout": "9527\n",
+      "started": {
+        "utc": "2026-12-03T16:27:05.727977+00:00",
+        "asia_shanghai": "2026-12-04T00:27:05.727977+08:00"
+      },
+      "returncode": 0,
+      "stdout": "9527\n",
+      "stderr": "",
+      "status": "ok",
+      "output_valid": true,
+      "failure": null,
+      "elapsed_ns": 42829300,
+      "elapsed_seconds": 0.0428293,
+      "ordinal": 12,
+      "phase": "measurement",
+      "round": 1,
+      "workload": "containers",
+      "language": "python"
+    }
+  ],
+  "complete": true,
+  "eligible_for_conclusions": false,
+  "failure": null,
+  "summary": null,
+  "parameters": {
+    "warmups_each": 1,
+    "measurements_each": 1,
+    "timeout_seconds": 60
+  },
+  "cwd": "C:\\Users\\zhoujian\\AppData\\Local\\Temp\\zj-benchmark-p4v_ek0g",
+  "cwd_cleaned": true,
+  "exit_code": 0,
+  "finished": {
+    "utc": "2026-12-03T16:27:05.771241+00:00",
+    "asia_shanghai": "2026-12-04T00:27:05.771241+08:00"
+  }
+}

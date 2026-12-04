@@ -1,0 +1,62 @@
+{
+  "created": "2026-12-03T16:45:13.035692+00:00",
+  "cwd": "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.4 (main, Apr  7 2026, 20:48:46) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\zhoujian\\.local\\bin\\python.exe",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "benchmarks/relocation_selftest.py",
+        "--output",
+        "docs/evidence/phase-4-remediation-relocation-final.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Relocation checks: 10 / 10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "benchmarks/selftest.py",
+        "--output",
+        "docs/evidence/phase-4-remediation-driver-final.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Benchmark driver checks: 10 / 10\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "benchmarks/recompute.py",
+        "benchmarks/runs/phase-4-formal.json",
+        "benchmarks/runs/phase-4-summary.json",
+        "--recorded-root",
+        "C:\\Users\\zhoujian\\OneDrive\\文档\\ZJScript",
+        "--output",
+        "docs/evidence/phase-4-remediation-recomputation-final.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Statistics: True Sources: True Overall: True\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'benchmarks/run.py', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/development-log.md', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "passed": true,
+  "earlier_attempt": {
+    "command": "python benchmarks/relocation_selftest.py --output docs/evidence/phase-4-remediation-relocation.json",
+    "exit_code": 1,
+    "result": "Windows subprocess pipe encoding mismatch caused UnicodeDecodeError, then TypeError in selftest. Empty output file preserved. Fixed fixture PYTHONIOENCODING=utf-8; v2 and final reruns have new filenames."
+  }
+}
